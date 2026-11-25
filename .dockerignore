@@ -1,4 +1,8 @@
 .git
+Data/
+Data_70_15_15/
+output/
+tmp/
 .env
 *.log
 *.pyc
@@ -11,6 +15,6 @@ web-tool/backend/outputs/
 
 # Keep comparison artifacts in GitHub, but only send the production weight to Docker.
 models/**
-!models/yolo11n_stomata/
-!models/yolo11n_stomata/weights/
-!models/yolo11n_stomata/weights/best.pt
+!models/yolo11s_stomata_seed0/
+!models/yolo11s_stomata_seed0/weights/
+!models/yolo11s_stomata_seed0/weights/best.pt

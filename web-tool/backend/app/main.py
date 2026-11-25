@@ -21,6 +21,7 @@ from .analyzer import (
     analyze_image,
     normalize_polygon,
     save_upload,
+    model_info,
 )
 from .batch_jobs import MAX_BATCH_IMAGES, BatchError, batch_manager
 from .explainer import build_explanation
@@ -37,8 +38,8 @@ class DetectionPolygonRequest(BaseModel):
 
 class BatchCreateRequest(BaseModel):
     expected_files: int
-    confidence: float = 0.5
-    iou: float = 0.3
+    confidence: float = 0.4
+    iou: float = 0.7
     magnification: int = 40
     prompt: str | None = None
 
@@ -81,7 +82,7 @@ def stop_batch_worker():
 
 @app.get("/api/health")
 def health(request: Request, response: Response):
-    cache_reset_version = "2026-09-08-stomaspot-v1"
+    cache_reset_version = "2026-11-25-yolo11s-seed0"
     if request.cookies.get("stomata_cache_reset") != cache_reset_version:
         response.headers["Clear-Site-Data"] = '"cache"'
         response.set_cookie(
@@ -92,14 +93,15 @@ def health(request: Request, response: Response):
             httponly=True,
             samesite="none",
         )
-    return {"status": "ok", "authentication_required": AUTH_REQUIRED}
+    return {"status": "ok", "authentication_required": AUTH_REQUIRED, "model": model_info(),
+            "defaults": {"confidence": 0.4, "iou": 0.7, "imgsz": 1280, "rect": False}}
 
 
 @app.post("/api/analyze")
 async def analyze(
     image: UploadFile = File(...),
-    confidence: float = Form(0.5),
-    iou: float = Form(0.3),
+    confidence: float = Form(0.4),
+    iou: float = Form(0.7),
     magnification: int = Form(40),
     prompt: str = Form(None),
     principal=Depends(get_principal),

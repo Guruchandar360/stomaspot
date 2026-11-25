@@ -158,8 +158,8 @@ function App() {
   const [batchJob, setBatchJob] = useState(null);
   const [batchToken, setBatchToken] = useState("");
   const [attachmentMenuOpen, setAttachmentMenuOpen] = useState(false);
-  const [confidence, setConfidence] = useState("0.50");
-  const [iou, setIou] = useState("0.30");
+  const [confidence, setConfidence] = useState("0.40");
+  const [iou, setIou] = useState("0.70");
   const [magnification, setMagnification] = useState("40");
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState(null);

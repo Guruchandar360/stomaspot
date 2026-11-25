@@ -1,9 +1,11 @@
 import csv
+import hashlib
 import os
 import re
 import threading
 import uuid
 from pathlib import Path
+from functools import lru_cache
 
 APP_DIR = Path(__file__).resolve().parents[1]
 OUTPUT_DIR = APP_DIR / "outputs"
@@ -17,7 +19,8 @@ from ultralytics import YOLO
 
 
 ROOT_DIR = Path(__file__).resolve().parents[3]
-DEFAULT_MODEL_PATH = ROOT_DIR / "models" / "yolo11n_stomata" / "weights" / "best.pt"
+DEFAULT_MODEL_PATH = ROOT_DIR / "models" / "yolo11s_stomata_seed0" / "weights" / "best.pt"
+EXPECTED_MODEL_SHA256 = "dfebde0bfc5031c18087cf4dabdb1dcb47a172d0c47a4b3da21ae0dcf17d051e"
 _model_path_override = os.getenv("STOMASPOT_MODEL_PATH", "").strip()
 MODEL_PATH = Path(_model_path_override).resolve() if _model_path_override else DEFAULT_MODEL_PATH
 UPLOAD_DIR = OUTPUT_DIR / "uploads"
@@ -41,9 +44,24 @@ class InferenceBusyError(RuntimeError):
     pass
 
 
+@lru_cache(maxsize=1)
+def model_info():
+    if not MODEL_PATH.is_file():
+        raise RuntimeError("Configured model checkpoint is missing")
+    digest = hashlib.sha256(MODEL_PATH.read_bytes()).hexdigest()
+    if MODEL_PATH == DEFAULT_MODEL_PATH and digest != EXPECTED_MODEL_SHA256:
+        raise RuntimeError("Production checkpoint does not match the frozen research model")
+    return {
+        "architecture": "YOLO11s-seg" if digest == EXPECTED_MODEL_SHA256 else "custom",
+        "checkpoint_sha256": digest,
+        "revision": "seed0-2026-11-25" if digest == EXPECTED_MODEL_SHA256 else "custom",
+    }
+
+
 def get_model():
     global _model
     if _model is None:
+        model_info()
         _model = YOLO(str(MODEL_PATH))
     return _model
 
@@ -109,6 +127,7 @@ def analyze_image(
             results = model.predict(
                 source=str(image_path),
                 imgsz=1280,
+                rect=False,
                 conf=confidence,
                 iou=iou,
                 max_det=MAX_DETECTIONS,

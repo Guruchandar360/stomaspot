@@ -1,9 +1,9 @@
 fastapi
 uvicorn[standard]
 python-multipart
-python-dotenv
-ultralytics
+ultralytics==8.4.174
 opencv-python-headless
 numpy
 openai
 firebase-admin
+python-dotenv

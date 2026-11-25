@@ -1,0 +1,10 @@
+{
+  "architecture": "yolo11s-seg",
+  "training_seed": 0,
+  "checkpoint": "weights/best.pt",
+  "sha256": "dfebde0bfc5031c18087cf4dabdb1dcb47a172d0c47a4b3da21ae0dcf17d051e",
+  "source_experiment": "comparison_seed0_v1/yolo11s-seg/seed0/training",
+  "evaluation": "locked_evaluation_v4",
+  "defaults": {"confidence": 0.4, "nms_iou": 0.7, "imgsz": 1280, "rect": false, "max_det": 1000},
+  "note": "Validation-selected defaults; changed interactive settings are not the locked research evaluation. External validation remains pending."
+}
