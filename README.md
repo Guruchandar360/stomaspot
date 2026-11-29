@@ -10,18 +10,19 @@ AI-generated explanations are optional. When no AI API key is configured, the ap
 
 ```text
 stomaspot/
-|-- Data/
-|   |-- images/
-|   |   |-- train/        # 452 training images
-|   |   `-- val/          # 48 validation images
-|   `-- labels/
-|       |-- train/        # 452 YOLO segmentation labels
-|       `-- val/          # 48 YOLO segmentation labels
+|-- Data_70_15_15/
+|   |-- images/           # train 350, val 75, test 75
+|   |-- labels/           # matching YOLO segmentation labels
+|   |-- data.yaml
+|   |-- split_manifest.csv
+|   |-- verification.json
+|   `-- README.md
 |-- models/
-|   |-- yolo11s_stomata_seed0/ # Final production weight and provenance
-|   |-- yolo11n_stomata/
-|   |-- yolov8n_stomata/
-|   `-- yolov8s_stomata/
+|   |-- yolo11s_stomata_seed0/ # deployed in the web app
+|   |-- yolo11n_stomata_seed0/
+|   |-- yolov8n_stomata_seed0/
+|   `-- yolov8s_stomata_seed0/
+|-- evaluation/           # seed-0 internal-test results and method
 |-- web-tool/
 |   |-- backend/
 |   `-- frontend/
@@ -30,9 +31,11 @@ stomaspot/
 `-- README.md
 ```
 
-The older comparison directories retain their training artifacts. The new `yolo11s_stomata_seed0` directory contains the final production `weights/best.pt` and its provenance. The web application uses this YOLO11s weight by default; older weights are preserved, not resumed or overwritten.
+All four models were trained from pretrained base weights on the same split, with seed 0, 300 epochs, 1280 input size and batch size 4 (Ultralytics 8.4.174). The web application uses the YOLO11s weight by default. Each model folder holds `weights/best.pt`, the training settings, per-epoch results, plots and a provenance file. Models from the earlier split remain available in the Git history.
 
-The `Data` directory contains the model training and validation dataset. Every image in `Data/images/train` or `Data/images/val` has a same-stem YOLO segmentation annotation in the corresponding `Data/labels` directory. The repository contains 500 images and 500 label files in total. Dataset images are stored with Git LFS, while generated Ultralytics `.cache` files are excluded because they can be rebuilt locally.
+## Dataset
+
+`Data_70_15_15` holds 500 images and 500 label files, split by species into 350 training, 75 validation and 75 test images (split seed 42). All labels are one class, stomata. The images are the same as in the earlier release. 12 label files differ from it: 11 that were empty there now have annotations, and one changed from 33 polygons to 32. Dataset images are stored with Git LFS, and generated Ultralytics `.cache` files are excluded. See [`Data_70_15_15/README.md`](Data_70_15_15/README.md) for per-species counts.
 
 ## Requirements for Windows
 
@@ -129,12 +132,18 @@ Each YOLO11s segmentation mask represents one detected stoma. The count equals t
 
 ## Model artifacts
 
-| Directory | Architecture | Application role |
-|---|---|---|
-| `models/yolo11s_stomata_seed0` | Final seed-0 YOLO11s segmentation | Default production inference model |
-| `models/yolo11n_stomata` | Older YOLO11n segmentation | Retained previous model |
-| `models/yolov8n_stomata` | YOLOv8n segmentation | Comparison training run |
-| `models/yolov8s_stomata` | YOLOv8s segmentation | Comparison training run |
+Results on the 75 internal-test images. Each confidence threshold was chosen on the validation images only. NMS IoU is 0.70. Precision, recall and F1 use mask matching at IoU 0.50. Count error and bias are stomata per image; positive bias means overcounting.
+
+| Directory | Confidence | Precision | Recall | F1 | Count MAE | Count bias | Application role |
+|---|---:|---:|---:|---:|---:|---:|---|
+| `models/yolov8n_stomata_seed0` | 0.45 | 0.935 | 0.973 | 0.954 | 3.35 | +2.47 | Comparison |
+| `models/yolov8s_stomata_seed0` | 0.45 | 0.938 | 0.964 | 0.951 | 3.13 | +1.72 | Comparison |
+| `models/yolo11n_stomata_seed0` | 0.45 | 0.927 | 0.965 | 0.946 | 4.09 | +2.47 | Comparison |
+| `models/yolo11s_stomata_seed0` | 0.40 | 0.916 | 0.980 | 0.947 | 4.53 | +4.24 | Deployed default |
+
+The deployed YOLO11s model has the highest recall here. It also has the largest count error and overcounting bias.
+
+These results come from one training seed and an image-level split. Independence between plants, leaves or slides is not verified, and external validation is pending. Details are in [`evaluation/`](evaluation/).
 
 To run the backend with another compatible weight, set an absolute path in `.env`:
 

@@ -1,0 +1,6 @@
+# No "path" entry: Ultralytics then uses the folder that holds this file.
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: stomata

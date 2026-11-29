@@ -1,0 +1,120 @@
+{
+  "frozen_utc": "2026-10-10T21:09:10.303397+00:00",
+  "identity": {
+    "policy": {
+      "selection": "max pooled mask F1 at IoU 0.50; ties: min count MAE, then max confidence",
+      "thresholds": [
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ],
+      "comparison": "strict confidence > threshold (same as native NMS)",
+      "matching": "Ultralytics 8.4.174 BaseValidator.match_predictions, default greedy one-to-one",
+      "mask_definition": "native validation raster masks, overlap_mask=True, mask_ratio=4",
+      "imgsz": 1280,
+      "batch": 1,
+      "workers": 0,
+      "rect": false,
+      "ap_conf": 0.001,
+      "nms_iou": 0.7,
+      "max_det": 1000,
+      "augment": false,
+      "seed": 0,
+      "architecture_selection": "not performed; report all four planned architectures"
+    },
+    "script_sha256": "db86c5f3474ed4f2089e23b25a504181f5e6822375178795d8a21e5117267c30",
+    "manifest_sha256": "c6a10389412cbb48c83de9bac6b77b1c78ed8733c9e22473e76cded2beb75b28",
+    "models": {
+      "yolov8n-seg": "6013cc8d66021dd0b8b425c32af38cbdbdd0d034c6f3c79d25e872e1ebf7f6a8",
+      "yolov8s-seg": "b5b1969a7e461e0c7c9eb5a4a5e445accb3dfdbbdf6111ef1a323a849a0cc380",
+      "yolo11n-seg": "0e6ed41b7635600aa28cafcb3b77178c2c1511a6a79ec17dbc50f198c42c93ef",
+      "yolo11s-seg": "dfebde0bfc5031c18087cf4dabdb1dcb47a172d0c47a4b3da21ae0dcf17d051e"
+    },
+    "runtime": {
+      "python": "3.12.3",
+      "torch": "2.9.1+cpu",
+      "torchvision": "0.24.1+cpu",
+      "ultralytics": "8.4.174",
+      "device": "cpu",
+      "threads": 4
+    }
+  },
+  "validation_selection": {
+    "yolov8n-seg": {
+      "confidence": 0.45,
+      "images": 75,
+      "ground_truth_total": 4432,
+      "predicted_total": 4570,
+      "mask_tp": 4302,
+      "mask_fp": 268,
+      "mask_fn": 130,
+      "mask_precision": 0.9413566739606127,
+      "mask_recall": 0.9706678700361011,
+      "mask_f1": 0.9557876027549433,
+      "count_mae": 2.96,
+      "count_rmse": 4.501851470969102,
+      "count_bias_pred_minus_gt": 1.84,
+      "count_r2_agreement": 0.9833176655970461
+    },
+    "yolov8s-seg": {
+      "confidence": 0.45,
+      "images": 75,
+      "ground_truth_total": 4432,
+      "predicted_total": 4556,
+      "mask_tp": 4298,
+      "mask_fp": 258,
+      "mask_fn": 134,
+      "mask_precision": 0.9433713784021072,
+      "mask_recall": 0.9697653429602888,
+      "mask_f1": 0.956386292834891,
+      "count_mae": 3.04,
+      "count_rmse": 4.342042530115675,
+      "count_bias_pred_minus_gt": 1.6533333333333333,
+      "count_r2_agreement": 0.9844810389172521
+    },
+    "yolo11n-seg": {
+      "confidence": 0.45,
+      "images": 75,
+      "ground_truth_total": 4432,
+      "predicted_total": 4575,
+      "mask_tp": 4294,
+      "mask_fp": 281,
+      "mask_fn": 138,
+      "mask_precision": 0.9385792349726776,
+      "mask_recall": 0.9688628158844765,
+      "mask_f1": 0.953480626179638,
+      "count_mae": 3.3733333333333335,
+      "count_rmse": 4.562163229580166,
+      "count_bias_pred_minus_gt": 1.9066666666666667,
+      "count_r2_agreement": 0.9828676815769665
+    },
+    "yolo11s-seg": {
+      "confidence": 0.4,
+      "images": 75,
+      "ground_truth_total": 4432,
+      "predicted_total": 4718,
+      "mask_tp": 4355,
+      "mask_fp": 363,
+      "mask_fn": 77,
+      "mask_precision": 0.9230606189063162,
+      "mask_recall": 0.9826263537906137,
+      "mask_f1": 0.9519125683060109,
+      "count_mae": 4.08,
+      "count_rmse": 5.75962961772138,
+      "count_bias_pred_minus_gt": 3.8133333333333335,
+      "count_r2_agreement": 0.9726936526351649
+    }
+  },
+  "note": "Written before any internal-test model inference. Thresholds are architecture-specific."
+}

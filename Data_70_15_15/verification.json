@@ -1,0 +1,3648 @@
+{
+  "seed": 42,
+  "source": "Data",
+  "destination": "Data_70_15_15",
+  "method": "Species-stratified random image-level split; not verified plant/leaf-independent",
+  "species_mapping": "Filename prefixes matched to manuscript totals, with representative visual inspection; not independent taxonomic confirmation",
+  "counts": {
+    "Jamun": {
+      "train": 42,
+      "val": 9,
+      "test": 9
+    },
+    "Ceriops": {
+      "train": 38,
+      "val": 8,
+      "test": 8
+    },
+    "Bruguiera": {
+      "train": 36,
+      "val": 7,
+      "test": 8
+    },
+    "Maize": {
+      "train": 123,
+      "val": 27,
+      "test": 26
+    },
+    "Wheat": {
+      "train": 111,
+      "val": 24,
+      "test": 24
+    }
+  },
+  "total_pairs": 500,
+  "copy_and_source_hash_verification_passes": 2,
+  "exact_duplicate_images": 0,
+  "empty_labels": 0,
+  "coordinate_warning_polygons": 601,
+  "coordinate_warning_files": 299,
+  "coordinate_warnings": [
+    {
+      "label": "labels\\train\\BGMST (11).txt",
+      "line": 93,
+      "minimum": 0.7099012399077278,
+      "maximum": 1.0080618031526336
+    },
+    {
+      "label": "labels\\train\\BGMST (15).txt",
+      "line": 29,
+      "minimum": 0.4085963783260271,
+      "maximum": 1.0007872588665736
+    },
+    {
+      "label": "labels\\train\\BGMST (15).txt",
+      "line": 99,
+      "minimum": -0.0040394100639015,
+      "maximum": 0.8955577119323564
+    },
+    {
+      "label": "labels\\train\\BGMST (16).txt",
+      "line": 86,
+      "minimum": 0.332801450835539,
+      "maximum": 1.0087765070209862
+    },
+    {
+      "label": "labels\\train\\BGMST (16).txt",
+      "line": 90,
+      "minimum": 0.6426062091503267,
+      "maximum": 1.0033088235294119
+    },
+    {
+      "label": "labels\\train\\BGMST (16).txt",
+      "line": 101,
+      "minimum": -0.0014911705899153997,
+      "maximum": 0.49777505796663135
+    },
+    {
+      "label": "labels\\train\\BGMST (17).txt",
+      "line": 34,
+      "minimum": 0.332288062283737,
+      "maximum": 1.0015018262206843
+    },
+    {
+      "label": "labels\\train\\BGMST (18).txt",
+      "line": 38,
+      "minimum": 0.17930951692325947,
+      "maximum": 1.006114164021635
+    },
+    {
+      "label": "labels\\train\\BGMST (18).txt",
+      "line": 105,
+      "minimum": -5.201019399803544e-06,
+      "maximum": 0.9578951474488999
+    },
+    {
+      "label": "labels\\train\\BGMST (20).txt",
+      "line": 24,
+      "minimum": -0.004889252815643783,
+      "maximum": 0.9138329738267416
+    },
+    {
+      "label": "labels\\train\\BGMST (20).txt",
+      "line": 101,
+      "minimum": 0.3849542924402342,
+      "maximum": 1.0003072232462997
+    },
+    {
+      "label": "labels\\train\\BGMST (20).txt",
+      "line": 106,
+      "minimum": -0.003841412935596297,
+      "maximum": 0.862331527257509
+    },
+    {
+      "label": "labels\\train\\BGMST (21).txt",
+      "line": 5,
+      "minimum": -0.0021395200679549665,
+      "maximum": 0.5957767041834786
+    },
+    {
+      "label": "labels\\train\\BGMST (21).txt",
+      "line": 8,
+      "minimum": -0.005473613297317602,
+      "maximum": 0.05128840436075323
+    },
+    {
+      "label": "labels\\train\\BGMST (21).txt",
+      "line": 22,
+      "minimum": -0.0008025055306111122,
+      "maximum": 0.27320707099339353
+    },
+    {
+      "label": "labels\\train\\BGMST (21).txt",
+      "line": 31,
+      "minimum": 0.19470392237686518,
+      "maximum": 1.0002468492205896
+    },
+    {
+      "label": "labels\\train\\BGMST (21).txt",
+      "line": 105,
+      "minimum": 0.4589474553866492,
+      "maximum": 1.0035704450319454
+    },
+    {
+      "label": "labels\\train\\BGMST (22).txt",
+      "line": 35,
+      "minimum": 0.07234285288701117,
+      "maximum": 1.0066126819051746
+    },
+    {
+      "label": "labels\\train\\BGMST (22).txt",
+      "line": 85,
+      "minimum": 0.6770833333333334,
+      "maximum": 1.005718954248366
+    },
+    {
+      "label": "labels\\train\\BGMST (22).txt",
+      "line": 105,
+      "minimum": 0.9384304461307943,
+      "maximum": 1.0003114913453743
+    },
+    {
+      "label": "labels\\train\\BGMST (23).txt",
+      "line": 39,
+      "minimum": 0.38293978657359506,
+      "maximum": 1.011285513155118
+    },
+    {
+      "label": "labels\\train\\BGMST (23).txt",
+      "line": 104,
+      "minimum": -0.0061327869318989064,
+      "maximum": 0.7684975205611997
+    },
+    {
+      "label": "labels\\train\\BGMST (23).txt",
+      "line": 105,
+      "minimum": -0.002981563257975541,
+      "maximum": 0.5469830549075155
+    },
+    {
+      "label": "labels\\train\\BGMST (23).txt",
+      "line": 106,
+      "minimum": -0.006435785659185926,
+      "maximum": 0.2820744682441442
+    },
+    {
+      "label": "labels\\train\\BGMST (24).txt",
+      "line": 5,
+      "minimum": -9.850788757429878e-05,
+      "maximum": 0.2838768770019812
+    },
+    {
+      "label": "labels\\train\\BGMST (24).txt",
+      "line": 15,
+      "minimum": 0.14098144861392842,
+      "maximum": 1.002440274960559
+    },
+    {
+      "label": "labels\\train\\BGMST (24).txt",
+      "line": 40,
+      "minimum": 0.4336169705438737,
+      "maximum": 1.006892689202378
+    },
+    {
+      "label": "labels\\train\\BGMST (24).txt",
+      "line": 100,
+      "minimum": -0.01000816993464043,
+      "maximum": 0.7208946078431373
+    },
+    {
+      "label": "labels\\train\\BGMST (25).txt",
+      "line": 37,
+      "minimum": -0.0050461212503130765,
+      "maximum": 0.5389367698562738
+    },
+    {
+      "label": "labels\\train\\BGMST (26).txt",
+      "line": 4,
+      "minimum": -0.0010699711356623872,
+      "maximum": 0.6561763876447364
+    },
+    {
+      "label": "labels\\train\\BGMST (26).txt",
+      "line": 41,
+      "minimum": 0.5319261325219743,
+      "maximum": 1.0063950867703404
+    },
+    {
+      "label": "labels\\train\\BGMST (26).txt",
+      "line": 65,
+      "minimum": -0.005624685771744481,
+      "maximum": 0.7122219079939668
+    },
+    {
+      "label": "labels\\train\\BGMST (27).txt",
+      "line": 5,
+      "minimum": -0.008293892269551503,
+      "maximum": 0.24609533468559833
+    },
+    {
+      "label": "labels\\train\\BGMST (27).txt",
+      "line": 75,
+      "minimum": -0.001817089580930245,
+      "maximum": 0.6709511966551325
+    },
+    {
+      "label": "labels\\train\\BGMST (27).txt",
+      "line": 85,
+      "minimum": 0.12906849785518962,
+      "maximum": 1.00272130911188
+    },
+    {
+      "label": "labels\\train\\BGMST (28).txt",
+      "line": 73,
+      "minimum": 0.23556199512870413,
+      "maximum": 1.0035601640119853
+    },
+    {
+      "label": "labels\\train\\BGMST (28).txt",
+      "line": 75,
+      "minimum": 0.7756511918492888,
+      "maximum": 1.0061004181084199
+    },
+    {
+      "label": "labels\\train\\BGMST (28).txt",
+      "line": 94,
+      "minimum": -0.0004182994831170496,
+      "maximum": 0.32701099780886567
+    },
+    {
+      "label": "labels\\train\\BGMST (29).txt",
+      "line": 46,
+      "minimum": 0.46181858600473247,
+      "maximum": 1.0038444534872624
+    },
+    {
+      "label": "labels\\train\\BGMST (30).txt",
+      "line": 86,
+      "minimum": 0.5521776627856835,
+      "maximum": 1.0040574875918458
+    },
+    {
+      "label": "labels\\train\\BGMST (31).txt",
+      "line": 5,
+      "minimum": 0.9140830922532946,
+      "maximum": 1.0002360575377691
+    },
+    {
+      "label": "labels\\train\\BGMST (31).txt",
+      "line": 25,
+      "minimum": 0.6487191980781633,
+      "maximum": 1.0071057873575069
+    },
+    {
+      "label": "labels\\train\\BGMST (31).txt",
+      "line": 52,
+      "minimum": 0.01733050226653969,
+      "maximum": 1.000495371853876
+    },
+    {
+      "label": "labels\\train\\BGMST (31).txt",
+      "line": 53,
+      "minimum": -0.0013918263934787442,
+      "maximum": 0.7368173973709334
+    },
+    {
+      "label": "labels\\train\\BGMST (31).txt",
+      "line": 65,
+      "minimum": -0.0030852353367566256,
+      "maximum": 0.2790257295835389
+    },
+    {
+      "label": "labels\\train\\BGMST (32).txt",
+      "line": 62,
+      "minimum": 0.9301521078108237,
+      "maximum": 1.004721005079685
+    },
+    {
+      "label": "labels\\train\\BGMST (33).txt",
+      "line": 96,
+      "minimum": 0.7952351172427734,
+      "maximum": 1.0008540529613907
+    },
+    {
+      "label": "labels\\train\\BGMST (33).txt",
+      "line": 101,
+      "minimum": 0.6441160292499838,
+      "maximum": 1.0019814113764318
+    },
+    {
+      "label": "labels\\train\\BGMST (34).txt",
+      "line": 1,
+      "minimum": 0.24891003331937753,
+      "maximum": 1.0470492289442468
+    },
+    {
+      "label": "labels\\train\\BGMST (38).txt",
+      "line": 5,
+      "minimum": 0.6973039215686273,
+      "maximum": 1.0142673822935684
+    },
+    {
+      "label": "labels\\train\\BGMST (39).txt",
+      "line": 6,
+      "minimum": -0.03680803004773386,
+      "maximum": 0.4178269856443282
+    },
+    {
+      "label": "labels\\train\\BGMST (4).txt",
+      "line": 1,
+      "minimum": -0.004327808471454842,
+      "maximum": 0.9798252265915575
+    },
+    {
+      "label": "labels\\train\\BGMST (4).txt",
+      "line": 50,
+      "minimum": -0.0016968325791854883,
+      "maximum": 0.5331589366515838
+    },
+    {
+      "label": "labels\\train\\BGMST (4).txt",
+      "line": 111,
+      "minimum": 0.5156430219146484,
+      "maximum": 1.0001441753171858
+    },
+    {
+      "label": "labels\\train\\BGMST (41).txt",
+      "line": 6,
+      "minimum": 0.5236878519933025,
+      "maximum": 1.0312264472949848
+    },
+    {
+      "label": "labels\\train\\BGMST (41).txt",
+      "line": 7,
+      "minimum": 0.7342122534790403,
+      "maximum": 1.0520124837549922
+    },
+    {
+      "label": "labels\\train\\BGMST (43).txt",
+      "line": 5,
+      "minimum": 0.7592704957015762,
+      "maximum": 1.0120441244320035
+    },
+    {
+      "label": "labels\\train\\BGMST (45).txt",
+      "line": 2,
+      "minimum": -0.020970424292068614,
+      "maximum": 0.8012859138736032
+    },
+    {
+      "label": "labels\\train\\BGMST (48).txt",
+      "line": 1,
+      "minimum": 0.07630495120422609,
+      "maximum": 1.0078943392425463
+    },
+    {
+      "label": "labels\\train\\BGMST (48).txt",
+      "line": 4,
+      "minimum": 0.0008581670294259062,
+      "maximum": 1.0135613455697834
+    },
+    {
+      "label": "labels\\train\\BGMST (49).txt",
+      "line": 1,
+      "minimum": 0.1266225124702177,
+      "maximum": 1.009898431295349
+    },
+    {
+      "label": "labels\\train\\BGMST (5).txt",
+      "line": 23,
+      "minimum": -0.0035374399217387685,
+      "maximum": 0.48373917173521613
+    },
+    {
+      "label": "labels\\train\\BGMST (5).txt",
+      "line": 40,
+      "minimum": 0.360086629479378,
+      "maximum": 1.0074166103222901
+    },
+    {
+      "label": "labels\\train\\BGMST (5).txt",
+      "line": 61,
+      "minimum": -0.0017961287078933658,
+      "maximum": 0.35169588989441936
+    },
+    {
+      "label": "labels\\train\\BGMST (6).txt",
+      "line": 38,
+      "minimum": -0.007205330138987978,
+      "maximum": 0.12372725303292895
+    },
+    {
+      "label": "labels\\train\\BGMST (7).txt",
+      "line": 45,
+      "minimum": 0.3146651086084991,
+      "maximum": 1.0012285273465025
+    },
+    {
+      "label": "labels\\train\\BGMST (7).txt",
+      "line": 48,
+      "minimum": -0.007568881122845195,
+      "maximum": 0.502103554453004
+    },
+    {
+      "label": "labels\\train\\BGMST (7).txt",
+      "line": 114,
+      "minimum": 0.2385378025083909,
+      "maximum": 1.0076377848436673
+    },
+    {
+      "label": "labels\\train\\BGMST (8).txt",
+      "line": 27,
+      "minimum": -0.004429786620530507,
+      "maximum": 0.9307189542483658
+    },
+    {
+      "label": "labels\\train\\BGMST (8).txt",
+      "line": 28,
+      "minimum": 0.055777825836216925,
+      "maximum": 1.0013123650666904
+    },
+    {
+      "label": "labels\\train\\MaizeST (1).txt",
+      "line": 13,
+      "minimum": 0.07521974306964165,
+      "maximum": 1.002936422413793
+    },
+    {
+      "label": "labels\\train\\MaizeST (1).txt",
+      "line": 21,
+      "minimum": -0.006121794871794872,
+      "maximum": 0.44780040221216694
+    },
+    {
+      "label": "labels\\train\\MaizeST (10).txt",
+      "line": 2,
+      "minimum": -0.008541666666666663,
+      "maximum": 0.08643790849673201
+    },
+    {
+      "label": "labels\\train\\MaizeST (10).txt",
+      "line": 17,
+      "minimum": -0.0005601145583361943,
+      "maximum": 0.3742558273452222
+    },
+    {
+      "label": "labels\\train\\MaizeST (10).txt",
+      "line": 18,
+      "minimum": -0.0053156612963656666,
+      "maximum": 0.7987526539278131
+    },
+    {
+      "label": "labels\\train\\MaizeST (100).txt",
+      "line": 37,
+      "minimum": 0.7444968553459117,
+      "maximum": 1.0052967767295597
+    },
+    {
+      "label": "labels\\train\\MaizeST (100).txt",
+      "line": 40,
+      "minimum": 0.3043254573170732,
+      "maximum": 1.0028544954567191
+    },
+    {
+      "label": "labels\\train\\MaizeST (101).txt",
+      "line": 44,
+      "minimum": 0.08963235294117648,
+      "maximum": 1.0043541666666667
+    },
+    {
+      "label": "labels\\train\\MaizeST (103).txt",
+      "line": 14,
+      "minimum": 0.6558415032679739,
+      "maximum": 1.0117187500000002
+    },
+    {
+      "label": "labels\\train\\MaizeST (104).txt",
+      "line": 32,
+      "minimum": 0.577986725663717,
+      "maximum": 1.0100714327028746
+    },
+    {
+      "label": "labels\\train\\MaizeST (105).txt",
+      "line": 14,
+      "minimum": -0.003120086477987405,
+      "maximum": 0.1945061043285239
+    },
+    {
+      "label": "labels\\train\\MaizeST (105).txt",
+      "line": 22,
+      "minimum": 0.32795578113251206,
+      "maximum": 1.0019526179941003
+    },
+    {
+      "label": "labels\\train\\MaizeST (105).txt",
+      "line": 30,
+      "minimum": 0.6178693231504694,
+      "maximum": 1.0163507598282127
+    },
+    {
+      "label": "labels\\train\\MaizeST (106).txt",
+      "line": 18,
+      "minimum": -0.006042817679557944,
+      "maximum": 0.5337394138675945
+    },
+    {
+      "label": "labels\\train\\MaizeST (106).txt",
+      "line": 35,
+      "minimum": 0.6889503205128206,
+      "maximum": 1.0010997988939165
+    },
+    {
+      "label": "labels\\train\\MaizeST (107).txt",
+      "line": 1,
+      "minimum": -0.007010743992606224,
+      "maximum": 0.27256412115061673
+    },
+    {
+      "label": "labels\\train\\MaizeST (107).txt",
+      "line": 8,
+      "minimum": -0.004166666666666661,
+      "maximum": 0.08086974163267097
+    },
+    {
+      "label": "labels\\train\\MaizeST (107).txt",
+      "line": 32,
+      "minimum": 0.8430584423423388,
+      "maximum": 1.0070705137857192
+    },
+    {
+      "label": "labels\\train\\MaizeST (107).txt",
+      "line": 43,
+      "minimum": 0.6558261494252875,
+      "maximum": 1.0050963488843812
+    },
+    {
+      "label": "labels\\train\\MaizeST (108).txt",
+      "line": 30,
+      "minimum": 0.12530451227665296,
+      "maximum": 1.0026890666355286
+    },
+    {
+      "label": "labels\\train\\MaizeST (109).txt",
+      "line": 7,
+      "minimum": -0.003992076282567781,
+      "maximum": 0.6914640410958904
+    },
+    {
+      "label": "labels\\train\\MaizeST (109).txt",
+      "line": 14,
+      "minimum": 0.4559375344884671,
+      "maximum": 1.001494097873671
+    },
+    {
+      "label": "labels\\train\\MaizeST (109).txt",
+      "line": 36,
+      "minimum": -0.00091594827586207,
+      "maximum": 0.986450585981519
+    },
+    {
+      "label": "labels\\train\\MaizeST (109).txt",
+      "line": 38,
+      "minimum": -0.009021441605839382,
+      "maximum": 0.6475075735890462
+    },
+    {
+      "label": "labels\\train\\MaizeST (11).txt",
+      "line": 2,
+      "minimum": -0.0007426026853765928,
+      "maximum": 0.37685037273695426
+    },
+    {
+      "label": "labels\\train\\MaizeST (110).txt",
+      "line": 1,
+      "minimum": -0.006331699346405227,
+      "maximum": 0.07187500000000001
+    },
+    {
+      "label": "labels\\train\\MaizeST (110).txt",
+      "line": 15,
+      "minimum": -0.006658496732026125,
+      "maximum": 0.8286017628205128
+    },
+    {
+      "label": "labels\\train\\MaizeST (110).txt",
+      "line": 17,
+      "minimum": 0.2510143527533854,
+      "maximum": 1.0059108564959403
+    },
+    {
+      "label": "labels\\train\\MaizeST (110).txt",
+      "line": 27,
+      "minimum": -0.010496545768566505,
+      "maximum": 0.180840021673609
+    },
+    {
+      "label": "labels\\train\\MaizeST (110).txt",
+      "line": 28,
+      "minimum": -0.002571836630286543,
+      "maximum": 0.4802297055702682
+    },
+    {
+      "label": "labels\\train\\MaizeST (110).txt",
+      "line": 45,
+      "minimum": 0.12889988687782802,
+      "maximum": 1.0071843669594536
+    },
+    {
+      "label": "labels\\train\\MaizeST (111).txt",
+      "line": 1,
+      "minimum": -0.000577098540145986,
+      "maximum": 0.07698715024330902
+    },
+    {
+      "label": "labels\\train\\MaizeST (111).txt",
+      "line": 7,
+      "minimum": -0.00027810003962627837,
+      "maximum": 0.7915076393961529
+    },
+    {
+      "label": "labels\\train\\MaizeST (111).txt",
+      "line": 31,
+      "minimum": 0.7039750659879338,
+      "maximum": 1.0010430529677934
+    },
+    {
+      "label": "labels\\train\\MaizeST (113).txt",
+      "line": 1,
+      "minimum": -0.0014140271493212403,
+      "maximum": 0.5751001602564102
+    },
+    {
+      "label": "labels\\train\\MaizeST (113).txt",
+      "line": 34,
+      "minimum": -0.006522596153846176,
+      "maximum": 0.793224358974359
+    },
+    {
+      "label": "labels\\train\\MaizeST (113).txt",
+      "line": 40,
+      "minimum": 0.9340804149982262,
+      "maximum": 1.002208203175843
+    },
+    {
+      "label": "labels\\train\\MaizeST (114).txt",
+      "line": 1,
+      "minimum": -0.002383180104683641,
+      "maximum": 0.11560987206085754
+    },
+    {
+      "label": "labels\\train\\MaizeST (114).txt",
+      "line": 16,
+      "minimum": -0.007268838908112248,
+      "maximum": 0.8198069852941177
+    },
+    {
+      "label": "labels\\train\\MaizeST (114).txt",
+      "line": 24,
+      "minimum": 0.2729011450897264,
+      "maximum": 1.0013472111817698
+    },
+    {
+      "label": "labels\\train\\MaizeST (114).txt",
+      "line": 45,
+      "minimum": 0.126811063218391,
+      "maximum": 1.0060094095109309
+    },
+    {
+      "label": "labels\\train\\MaizeST (115).txt",
+      "line": 5,
+      "minimum": -0.0026258937579506066,
+      "maximum": 0.41519854586129756
+    },
+    {
+      "label": "labels\\train\\MaizeST (115).txt",
+      "line": 18,
+      "minimum": -0.004616611962071371,
+      "maximum": 0.49926685116059555
+    },
+    {
+      "label": "labels\\train\\MaizeST (116).txt",
+      "line": 31,
+      "minimum": -0.009582182320441923,
+      "maximum": 0.7051646625501028
+    },
+    {
+      "label": "labels\\train\\MaizeST (118).txt",
+      "line": 7,
+      "minimum": 0.14967208344525026,
+      "maximum": 1.0010559360730595
+    },
+    {
+      "label": "labels\\train\\MaizeST (118).txt",
+      "line": 10,
+      "minimum": -0.002606837606837563,
+      "maximum": 0.7604519230769231
+    },
+    {
+      "label": "labels\\train\\MaizeST (119).txt",
+      "line": 2,
+      "minimum": -0.009709978870593132,
+      "maximum": 0.48992842836946277
+    },
+    {
+      "label": "labels\\train\\MaizeST (119).txt",
+      "line": 35,
+      "minimum": 0.8562554887194672,
+      "maximum": 1.005294292508918
+    },
+    {
+      "label": "labels\\train\\MaizeST (12).txt",
+      "line": 4,
+      "minimum": -0.001924665229043784,
+      "maximum": 0.45654835063122123
+    },
+    {
+      "label": "labels\\train\\MaizeST (120).txt",
+      "line": 24,
+      "minimum": -0.004330065359477122,
+      "maximum": 0.06802083333333334
+    },
+    {
+      "label": "labels\\train\\MaizeST (121).txt",
+      "line": 18,
+      "minimum": -0.003617680180180101,
+      "maximum": 0.6010201377848436
+    },
+    {
+      "label": "labels\\train\\MaizeST (122).txt",
+      "line": 23,
+      "minimum": -0.0002866972477063949,
+      "maximum": 0.28534808418780355
+    },
+    {
+      "label": "labels\\train\\MaizeST (122).txt",
+      "line": 31,
+      "minimum": 0.659285287526418,
+      "maximum": 1.0016343390804596
+    },
+    {
+      "label": "labels\\train\\MaizeST (123).txt",
+      "line": 1,
+      "minimum": -0.0018616687578419074,
+      "maximum": 0.17396568832468162
+    },
+    {
+      "label": "labels\\train\\MaizeST (124).txt",
+      "line": 13,
+      "minimum": 0.2877500407043007,
+      "maximum": 1.0033826364175564
+    },
+    {
+      "label": "labels\\train\\MaizeST (125).txt",
+      "line": 25,
+      "minimum": 0.6245672142730966,
+      "maximum": 1.0001632882882885
+    },
+    {
+      "label": "labels\\train\\MaizeST (126).txt",
+      "line": 3,
+      "minimum": -0.00486145937813441,
+      "maximum": 0.18804288683042594
+    },
+    {
+      "label": "labels\\train\\MaizeST (126).txt",
+      "line": 21,
+      "minimum": -0.0028645833333333036,
+      "maximum": 0.3112745098039216
+    },
+    {
+      "label": "labels\\train\\MaizeST (126).txt",
+      "line": 45,
+      "minimum": 0.9306468665897732,
+      "maximum": 1.0077144607843138
+    },
+    {
+      "label": "labels\\train\\MaizeST (128).txt",
+      "line": 11,
+      "minimum": -0.0070121951219512075,
+      "maximum": 0.2494181412402359
+    },
+    {
+      "label": "labels\\train\\MaizeST (128).txt",
+      "line": 28,
+      "minimum": -0.00995036101083026,
+      "maximum": 0.9689689955404542
+    },
+    {
+      "label": "labels\\train\\MaizeST (129).txt",
+      "line": 2,
+      "minimum": -0.005837394129249332,
+      "maximum": 0.3464527859960552
+    },
+    {
+      "label": "labels\\train\\MaizeST (13).txt",
+      "line": 11,
+      "minimum": 0.1780805459438677,
+      "maximum": 1.0052389705882352
+    },
+    {
+      "label": "labels\\train\\MaizeST (13).txt",
+      "line": 32,
+      "minimum": 0.7273003053680489,
+      "maximum": 1.0001442964480873
+    },
+    {
+      "label": "labels\\train\\MaizeST (130).txt",
+      "line": 2,
+      "minimum": -0.0047349175109944585,
+      "maximum": 0.2600313661710037
+    },
+    {
+      "label": "labels\\train\\MaizeST (132).txt",
+      "line": 31,
+      "minimum": 0.037734197061838656,
+      "maximum": 1.0103468032883842
+    },
+    {
+      "label": "labels\\train\\MaizeST (133).txt",
+      "line": 8,
+      "minimum": -0.005423405371881108,
+      "maximum": 0.1824645681265207
+    },
+    {
+      "label": "labels\\train\\MaizeST (133).txt",
+      "line": 18,
+      "minimum": 0.34062370389439506,
+      "maximum": 1.000145878920496
+    },
+    {
+      "label": "labels\\train\\MaizeST (133).txt",
+      "line": 34,
+      "minimum": 0.5877124217861208,
+      "maximum": 1.0002509536237705
+    },
+    {
+      "label": "labels\\train\\MaizeST (133).txt",
+      "line": 35,
+      "minimum": 0.8167883304766572,
+      "maximum": 1.0029120895828134
+    },
+    {
+      "label": "labels\\train\\MaizeST (133).txt",
+      "line": 37,
+      "minimum": -0.002588682432432273,
+      "maximum": 0.9314012541953718
+    },
+    {
+      "label": "labels\\train\\MaizeST (134).txt",
+      "line": 12,
+      "minimum": 0.3647875816993465,
+      "maximum": 1.0069791666666668
+    },
+    {
+      "label": "labels\\train\\MaizeST (135).txt",
+      "line": 2,
+      "minimum": -0.006045751633986887,
+      "maximum": 0.45499999999999996
+    },
+    {
+      "label": "labels\\train\\MaizeST (135).txt",
+      "line": 5,
+      "minimum": -0.0031045751633986094,
+      "maximum": 0.6414062499999998
+    },
+    {
+      "label": "labels\\train\\MaizeST (135).txt",
+      "line": 23,
+      "minimum": 0.01779720897367965,
+      "maximum": 1.0002333463270963
+    },
+    {
+      "label": "labels\\train\\MaizeST (135).txt",
+      "line": 24,
+      "minimum": 0.4949609760406029,
+      "maximum": 1.0004748269611075
+    },
+    {
+      "label": "labels\\train\\MaizeST (136).txt",
+      "line": 4,
+      "minimum": -0.003340955284552812,
+      "maximum": 0.27585485413677663
+    },
+    {
+      "label": "labels\\train\\MaizeST (136).txt",
+      "line": 37,
+      "minimum": 0.9360937500000003,
+      "maximum": 1.0016250000000002
+    },
+    {
+      "label": "labels\\train\\MaizeST (137).txt",
+      "line": 9,
+      "minimum": 0.41422793455577817,
+      "maximum": 1.0011416970556455
+    },
+    {
+      "label": "labels\\train\\MaizeST (137).txt",
+      "line": 35,
+      "minimum": 0.28703224522292986,
+      "maximum": 1.0032575662961576
+    },
+    {
+      "label": "labels\\train\\MaizeST (138).txt",
+      "line": 32,
+      "minimum": 0.7761628399200788,
+      "maximum": 1.0167071459412784
+    },
+    {
+      "label": "labels\\train\\MaizeST (139).txt",
+      "line": 31,
+      "minimum": 0.013424868024132763,
+      "maximum": 1.0035692633010973
+    },
+    {
+      "label": "labels\\train\\MaizeST (140).txt",
+      "line": 21,
+      "minimum": -0.005124164278892055,
+      "maximum": 0.36527332996235734
+    },
+    {
+      "label": "labels\\train\\MaizeST (140).txt",
+      "line": 32,
+      "minimum": 0.6236928104575163,
+      "maximum": 1.0025000000000002
+    },
+    {
+      "label": "labels\\train\\MaizeST (140).txt",
+      "line": 43,
+      "minimum": 0.6971147896039606,
+      "maximum": 1.0087462790396686
+    },
+    {
+      "label": "labels\\train\\MaizeST (141).txt",
+      "line": 41,
+      "minimum": 0.9223856209150325,
+      "maximum": 1.000761217948718
+    },
+    {
+      "label": "labels\\train\\MaizeST (142).txt",
+      "line": 43,
+      "minimum": -0.013777935107130249,
+      "maximum": 0.7946933734856781
+    },
+    {
+      "label": "labels\\train\\MaizeST (142).txt",
+      "line": 47,
+      "minimum": 0.46871936274509807,
+      "maximum": 1.009287293348712
+    },
+    {
+      "label": "labels\\train\\MaizeST (143).txt",
+      "line": 1,
+      "minimum": -0.0003316949370341807,
+      "maximum": 0.0626983744538679
+    },
+    {
+      "label": "labels\\train\\MaizeST (145).txt",
+      "line": 9,
+      "minimum": -0.0009960605246664362,
+      "maximum": 0.6856592465753425
+    },
+    {
+      "label": "labels\\train\\MaizeST (145).txt",
+      "line": 10,
+      "minimum": -0.002347361708911208,
+      "maximum": 0.8291946138211382
+    },
+    {
+      "label": "labels\\train\\MaizeST (145).txt",
+      "line": 42,
+      "minimum": -0.0002580275229357554,
+      "maximum": 0.7132334202794268
+    },
+    {
+      "label": "labels\\train\\MaizeST (146).txt",
+      "line": 2,
+      "minimum": -0.008355352658015925,
+      "maximum": 0.19515131991124904
+    },
+    {
+      "label": "labels\\train\\MaizeST (146).txt",
+      "line": 34,
+      "minimum": 0.10025073247689888,
+      "maximum": 1.002496408045977
+    },
+    {
+      "label": "labels\\train\\MaizeST (147).txt",
+      "line": 6,
+      "minimum": -0.0011551469840301051,
+      "maximum": 0.06993884141999797
+    },
+    {
+      "label": "labels\\train\\MaizeST (148).txt",
+      "line": 22,
+      "minimum": 0.38640261824650973,
+      "maximum": 1.0036014546351086
+    },
+    {
+      "label": "labels\\train\\MaizeST (148).txt",
+      "line": 23,
+      "minimum": -0.011819137421422873,
+      "maximum": 0.9251800690021231
+    },
+    {
+      "label": "labels\\train\\MaizeST (148).txt",
+      "line": 26,
+      "minimum": -0.0005620169441141132,
+      "maximum": 0.29379512407420366
+    },
+    {
+      "label": "labels\\train\\MaizeST (148).txt",
+      "line": 27,
+      "minimum": -0.0059117647058823585,
+      "maximum": 0.07338848039215687
+    },
+    {
+      "label": "labels\\train\\MaizeST (149).txt",
+      "line": 19,
+      "minimum": -0.008972993745673013,
+      "maximum": 0.17589953620586476
+    },
+    {
+      "label": "labels\\train\\MaizeST (15).txt",
+      "line": 4,
+      "minimum": -0.002906480021030481,
+      "maximum": 0.28113853322611904
+    },
+    {
+      "label": "labels\\train\\MaizeST (15).txt",
+      "line": 42,
+      "minimum": 0.08681693989071029,
+      "maximum": 1.012482588663881
+    },
+    {
+      "label": "labels\\train\\MaizeST (150).txt",
+      "line": 2,
+      "minimum": -0.000543341256122153,
+      "maximum": 0.15006905960309794
+    },
+    {
+      "label": "labels\\train\\MaizeST (150).txt",
+      "line": 3,
+      "minimum": -0.0016086540534713182,
+      "maximum": 0.264461207078778
+    },
+    {
+      "label": "labels\\train\\MaizeST (153).txt",
+      "line": 36,
+      "minimum": -0.0010903969957081502,
+      "maximum": 0.6441442957726725
+    },
+    {
+      "label": "labels\\train\\MaizeST (154).txt",
+      "line": 13,
+      "minimum": 0.29683453570107293,
+      "maximum": 1.0076847484276732
+    },
+    {
+      "label": "labels\\train\\MaizeST (155).txt",
+      "line": 3,
+      "minimum": -0.004199420103092775,
+      "maximum": 0.12122666936190282
+    },
+    {
+      "label": "labels\\train\\MaizeST (155).txt",
+      "line": 27,
+      "minimum": 0.41776055936073075,
+      "maximum": 1.0035560479899723
+    },
+    {
+      "label": "labels\\train\\MaizeST (156).txt",
+      "line": 1,
+      "minimum": -0.005092248403101266,
+      "maximum": 0.5285531392399622
+    },
+    {
+      "label": "labels\\train\\MaizeST (157).txt",
+      "line": 1,
+      "minimum": -0.003131139489194495,
+      "maximum": 0.08429723313686968
+    },
+    {
+      "label": "labels\\train\\MaizeST (157).txt",
+      "line": 3,
+      "minimum": -0.00023872110087485335,
+      "maximum": 0.45819738342625443
+    },
+    {
+      "label": "labels\\train\\MaizeST (157).txt",
+      "line": 4,
+      "minimum": -0.0038483209375704116,
+      "maximum": 0.24207974137931038
+    },
+    {
+      "label": "labels\\train\\MaizeST (157).txt",
+      "line": 8,
+      "minimum": -0.0021011799893960294,
+      "maximum": 0.6543445722687038
+    },
+    {
+      "label": "labels\\train\\MaizeST (158).txt",
+      "line": 1,
+      "minimum": -0.004638364779874212,
+      "maximum": 0.10146894654088048
+    },
+    {
+      "label": "labels\\train\\MaizeST (16).txt",
+      "line": 1,
+      "minimum": -0.0014228255404726017,
+      "maximum": 0.17679166666666665
+    },
+    {
+      "label": "labels\\train\\MaizeST (16).txt",
+      "line": 17,
+      "minimum": 0.28171568627450994,
+      "maximum": 1.00259375
+    },
+    {
+      "label": "labels\\train\\MaizeST (16).txt",
+      "line": 32,
+      "minimum": 0.74700750200003,
+      "maximum": 1.0027268571978445
+    },
+    {
+      "label": "labels\\train\\MaizeST (17).txt",
+      "line": 24,
+      "minimum": -0.0016949892104594375,
+      "maximum": 0.6312179860519987
+    },
+    {
+      "label": "labels\\train\\MaizeST (18).txt",
+      "line": 30,
+      "minimum": -0.001326593137254776,
+      "maximum": 0.894583813917724
+    },
+    {
+      "label": "labels\\train\\MaizeST (19).txt",
+      "line": 1,
+      "minimum": -0.0035078251484079825,
+      "maximum": 0.1104835626911315
+    },
+    {
+      "label": "labels\\train\\MaizeST (2).txt",
+      "line": 1,
+      "minimum": -0.007071865443425062,
+      "maximum": 0.19181001529051986
+    },
+    {
+      "label": "labels\\train\\MaizeST (2).txt",
+      "line": 47,
+      "minimum": -0.005136612021857741,
+      "maximum": 0.9295818600664308
+    },
+    {
+      "label": "labels\\train\\MaizeST (20).txt",
+      "line": 1,
+      "minimum": -0.0063461538461538234,
+      "maximum": 0.18588738059326296
+    },
+    {
+      "label": "labels\\train\\MaizeST (20).txt",
+      "line": 21,
+      "minimum": 0.5525398885044214,
+      "maximum": 1.0100949754901962
+    },
+    {
+      "label": "labels\\train\\MaizeST (20).txt",
+      "line": 36,
+      "minimum": 0.8455729166666667,
+      "maximum": 1.0124591503267977
+    },
+    {
+      "label": "labels\\train\\MaizeST (21).txt",
+      "line": 28,
+      "minimum": 0.6547945827396419,
+      "maximum": 1.0079864166876207
+    },
+    {
+      "label": "labels\\train\\MaizeST (22).txt",
+      "line": 27,
+      "minimum": 0.7027055052790346,
+      "maximum": 1.0071834935897437
+    },
+    {
+      "label": "labels\\train\\MaizeST (22).txt",
+      "line": 28,
+      "minimum": 0.5450473292765383,
+      "maximum": 1.0120510057471264
+    },
+    {
+      "label": "labels\\train\\MaizeST (22).txt",
+      "line": 42,
+      "minimum": 0.25324940286624226,
+      "maximum": 1.0045415990175264
+    },
+    {
+      "label": "labels\\train\\MaizeST (25).txt",
+      "line": 22,
+      "minimum": -0.00161446953143957,
+      "maximum": 0.6240767914351951
+    },
+    {
+      "label": "labels\\train\\MaizeST (26).txt",
+      "line": 1,
+      "minimum": -0.0002669856625231383,
+      "maximum": 0.5921211870026525
+    },
+    {
+      "label": "labels\\train\\MaizeST (27).txt",
+      "line": 2,
+      "minimum": -0.0051227978501045095,
+      "maximum": 0.0759226945854484
+    },
+    {
+      "label": "labels\\train\\MaizeST (27).txt",
+      "line": 25,
+      "minimum": 0.12629871202113602,
+      "maximum": 1.0012371461133993
+    },
+    {
+      "label": "labels\\train\\MaizeST (27).txt",
+      "line": 26,
+      "minimum": 0.8884789504036908,
+      "maximum": 1.0013799019607845
+    },
+    {
+      "label": "labels\\train\\MaizeST (28).txt",
+      "line": 12,
+      "minimum": 0.18866883736462964,
+      "maximum": 1.001278892944039
+    },
+    {
+      "label": "labels\\train\\MaizeST (28).txt",
+      "line": 36,
+      "minimum": 0.17486932046642537,
+      "maximum": 1.0049576424860251
+    },
+    {
+      "label": "labels\\train\\MaizeST (29).txt",
+      "line": 14,
+      "minimum": -0.020119121287128703,
+      "maximum": 0.12951570892383352
+    },
+    {
+      "label": "labels\\train\\MaizeST (29).txt",
+      "line": 23,
+      "minimum": 0.7236248575752936,
+      "maximum": 1.0037976113038451
+    },
+    {
+      "label": "labels\\train\\MaizeST (29).txt",
+      "line": 29,
+      "minimum": -0.00911096786989282,
+      "maximum": 0.7011775918882692
+    },
+    {
+      "label": "labels\\train\\MaizeST (3).txt",
+      "line": 1,
+      "minimum": 0.9112915231168393,
+      "maximum": 1.0051173852133044
+    },
+    {
+      "label": "labels\\train\\MaizeST (3).txt",
+      "line": 35,
+      "minimum": -0.007034802378453945,
+      "maximum": 0.5560097027618324
+    },
+    {
+      "label": "labels\\train\\MaizeST (30).txt",
+      "line": 5,
+      "minimum": 0.0005218037441221445,
+      "maximum": 1.0001366892911012
+    },
+    {
+      "label": "labels\\train\\MaizeST (31).txt",
+      "line": 34,
+      "minimum": 0.7293330228018808,
+      "maximum": 1.0094598416289593
+    },
+    {
+      "label": "labels\\train\\MaizeST (32).txt",
+      "line": 7,
+      "minimum": -0.0020544982698961363,
+      "maximum": 0.7856617647058823
+    },
+    {
+      "label": "labels\\train\\MaizeST (32).txt",
+      "line": 28,
+      "minimum": -0.0036001919545985456,
+      "maximum": 0.8060589658998301
+    },
+    {
+      "label": "labels\\train\\MaizeST (33).txt",
+      "line": 1,
+      "minimum": -0.001285280403529531,
+      "maximum": 0.176426294353463
+    },
+    {
+      "label": "labels\\train\\MaizeST (33).txt",
+      "line": 38,
+      "minimum": 0.6440855305328261,
+      "maximum": 1.002872170359732
+    },
+    {
+      "label": "labels\\train\\MaizeST (34).txt",
+      "line": 6,
+      "minimum": -0.001253821169277688,
+      "maximum": 0.8010801768882947
+    },
+    {
+      "label": "labels\\train\\MaizeST (34).txt",
+      "line": 14,
+      "minimum": -0.008205581761006246,
+      "maximum": 0.3968622826489086
+    },
+    {
+      "label": "labels\\train\\MaizeST (34).txt",
+      "line": 39,
+      "minimum": 0.18976824457593697,
+      "maximum": 1.001641238349383
+    },
+    {
+      "label": "labels\\train\\MaizeST (35).txt",
+      "line": 23,
+      "minimum": -0.002169540229885003,
+      "maximum": 0.3697430696416497
+    },
+    {
+      "label": "labels\\train\\MaizeST (37).txt",
+      "line": 5,
+      "minimum": -0.00125921928404382,
+      "maximum": 0.7890863914373089
+    },
+    {
+      "label": "labels\\train\\MaizeST (38).txt",
+      "line": 8,
+      "minimum": 0.28040767824132296,
+      "maximum": 1.0074287950519243
+    },
+    {
+      "label": "labels\\train\\MaizeST (38).txt",
+      "line": 37,
+      "minimum": 0.871346153846154,
+      "maximum": 1.007101558572147
+    },
+    {
+      "label": "labels\\train\\MaizeST (39).txt",
+      "line": 9,
+      "minimum": -0.0013598744292237324,
+      "maximum": 0.2963750111916913
+    },
+    {
+      "label": "labels\\train\\MaizeST (39).txt",
+      "line": 27,
+      "minimum": -0.008718722073279572,
+      "maximum": 0.7613185354570782
+    },
+    {
+      "label": "labels\\train\\MaizeST (4).txt",
+      "line": 1,
+      "minimum": -0.007077960140679944,
+      "maximum": 0.07076619236987486
+    },
+    {
+      "label": "labels\\train\\MaizeST (4).txt",
+      "line": 6,
+      "minimum": -0.0037974422442244174,
+      "maximum": 0.17889689704264541
+    },
+    {
+      "label": "labels\\train\\MaizeST (40).txt",
+      "line": 19,
+      "minimum": 0.34966768771153606,
+      "maximum": 1.0106944109611058
+    },
+    {
+      "label": "labels\\train\\MaizeST (42).txt",
+      "line": 24,
+      "minimum": -0.006617847676956501,
+      "maximum": 0.860314561590149
+    },
+    {
+      "label": "labels\\train\\MaizeST (43).txt",
+      "line": 20,
+      "minimum": -0.01142241379310347,
+      "maximum": 0.5878056682443092
+    },
+    {
+      "label": "labels\\train\\MaizeST (44).txt",
+      "line": 1,
+      "minimum": -0.007659865748101034,
+      "maximum": 0.19069256756756758
+    },
+    {
+      "label": "labels\\train\\MaizeST (44).txt",
+      "line": 3,
+      "minimum": -0.008024673909288205,
+      "maximum": 0.3698292087137594
+    },
+    {
+      "label": "labels\\train\\MaizeST (44).txt",
+      "line": 4,
+      "minimum": -0.00939542483660126,
+      "maximum": 0.5927083333333335
+    },
+    {
+      "label": "labels\\train\\MaizeST (44).txt",
+      "line": 5,
+      "minimum": -0.009050414220889981,
+      "maximum": 0.8119194532908706
+    },
+    {
+      "label": "labels\\train\\MaizeST (44).txt",
+      "line": 27,
+      "minimum": 0.6737854377419757,
+      "maximum": 1.011740313163482
+    },
+    {
+      "label": "labels\\train\\MaizeST (45).txt",
+      "line": 35,
+      "minimum": 0.7678459549878347,
+      "maximum": 1.0055396927627498
+    },
+    {
+      "label": "labels\\train\\MaizeST (46).txt",
+      "line": 30,
+      "minimum": -0.011846264367815943,
+      "maximum": 0.5884803921568627
+    },
+    {
+      "label": "labels\\train\\MaizeST (46).txt",
+      "line": 49,
+      "minimum": 0.2119018151815182,
+      "maximum": 1.0014190050226741
+    },
+    {
+      "label": "labels\\train\\MaizeST (47).txt",
+      "line": 4,
+      "minimum": -0.00044117647058819395,
+      "maximum": 0.28277083333333336
+    },
+    {
+      "label": "labels\\train\\MaizeST (5).txt",
+      "line": 3,
+      "minimum": -0.0005978000956480057,
+      "maximum": 0.5858104674796748
+    },
+    {
+      "label": "labels\\train\\MaizeST (5).txt",
+      "line": 15,
+      "minimum": -0.00023698884758360054,
+      "maximum": 0.2476914619627281
+    },
+    {
+      "label": "labels\\train\\MaizeST (5).txt",
+      "line": 24,
+      "minimum": 0.5183542269366763,
+      "maximum": 1.0034357923497266
+    },
+    {
+      "label": "labels\\train\\MaizeST (5).txt",
+      "line": 38,
+      "minimum": 0.8959375000000002,
+      "maximum": 1.0002042483660132
+    },
+    {
+      "label": "labels\\train\\MaizeST (5).txt",
+      "line": 39,
+      "minimum": 0.3356892076502734,
+      "maximum": 1.0018118504232296
+    },
+    {
+      "label": "labels\\train\\MaizeST (52).txt",
+      "line": 1,
+      "minimum": -0.009232026143790836,
+      "maximum": 0.14666666666666667
+    },
+    {
+      "label": "labels\\train\\MaizeST (52).txt",
+      "line": 2,
+      "minimum": -0.005439428082990059,
+      "maximum": 0.5444958168207837
+    },
+    {
+      "label": "labels\\train\\MaizeST (52).txt",
+      "line": 3,
+      "minimum": -0.0024703175155663883,
+      "maximum": 0.35561883629191315
+    },
+    {
+      "label": "labels\\train\\MaizeST (52).txt",
+      "line": 5,
+      "minimum": -0.0032961460446247065,
+      "maximum": 0.8794360632183907
+    },
+    {
+      "label": "labels\\train\\MaizeST (52).txt",
+      "line": 6,
+      "minimum": -0.003471283783783778,
+      "maximum": 0.26313703409291644
+    },
+    {
+      "label": "labels\\train\\MaizeST (52).txt",
+      "line": 13,
+      "minimum": 0.21887603683129137,
+      "maximum": 1.0125828751617076
+    },
+    {
+      "label": "labels\\train\\MaizeST (52).txt",
+      "line": 24,
+      "minimum": -0.0022172288543402512,
+      "maximum": 0.8726143427943082
+    },
+    {
+      "label": "labels\\train\\MaizeST (53).txt",
+      "line": 26,
+      "minimum": 0.5502450980392157,
+      "maximum": 1.0057291666666668
+    },
+    {
+      "label": "labels\\train\\MaizeST (54).txt",
+      "line": 11,
+      "minimum": 0.1134158592100913,
+      "maximum": 1.009474302853437
+    },
+    {
+      "label": "labels\\train\\MaizeST (54).txt",
+      "line": 34,
+      "minimum": -0.00535833333333322,
+      "maximum": 0.7034248366013072
+    },
+    {
+      "label": "labels\\train\\MaizeST (54).txt",
+      "line": 39,
+      "minimum": 0.68940679821529,
+      "maximum": 1.0014743476727788
+    },
+    {
+      "label": "labels\\train\\MaizeST (55).txt",
+      "line": 9,
+      "minimum": -0.0010333948038588464,
+      "maximum": 0.674540946896993
+    },
+    {
+      "label": "labels\\train\\MaizeST (55).txt",
+      "line": 15,
+      "minimum": 0.20629994292237452,
+      "maximum": 1.0023312292953712
+    },
+    {
+      "label": "labels\\train\\MaizeST (60).txt",
+      "line": 2,
+      "minimum": -0.0009100350190690648,
+      "maximum": 0.4462050343456255
+    },
+    {
+      "label": "labels\\train\\MaizeST (60).txt",
+      "line": 3,
+      "minimum": -0.006378833584715948,
+      "maximum": 0.6081770833333334
+    },
+    {
+      "label": "labels\\train\\MaizeST (60).txt",
+      "line": 31,
+      "minimum": -0.0029724454214674623,
+      "maximum": 0.7081607936281447
+    },
+    {
+      "label": "labels\\train\\MaizeST (62).txt",
+      "line": 1,
+      "minimum": -0.0025232415469196054,
+      "maximum": 0.15368155836341757
+    },
+    {
+      "label": "labels\\train\\MaizeST (62).txt",
+      "line": 2,
+      "minimum": -0.004874359653771356,
+      "maximum": 0.3261120495495496
+    },
+    {
+      "label": "labels\\train\\MaizeST (62).txt",
+      "line": 3,
+      "minimum": -0.0028800056401579134,
+      "maximum": 0.4992013007614214
+    },
+    {
+      "label": "labels\\train\\MaizeST (62).txt",
+      "line": 4,
+      "minimum": -0.009102029393709512,
+      "maximum": 0.7134697283609576
+    },
+    {
+      "label": "labels\\train\\MaizeST (62).txt",
+      "line": 5,
+      "minimum": -0.008020381503183356,
+      "maximum": 0.8840960543337647
+    },
+    {
+      "label": "labels\\train\\MaizeST (62).txt",
+      "line": 32,
+      "minimum": 0.6687700283620022,
+      "maximum": 1.0095302389897727
+    },
+    {
+      "label": "labels\\train\\MaizeST (63).txt",
+      "line": 2,
+      "minimum": -0.0024356314707820823,
+      "maximum": 0.46777493957372
+    },
+    {
+      "label": "labels\\train\\MaizeST (63).txt",
+      "line": 10,
+      "minimum": -0.005758078298082952,
+      "maximum": 0.9087107762806509
+    },
+    {
+      "label": "labels\\train\\MaizeST (63).txt",
+      "line": 39,
+      "minimum": 0.3895325203252033,
+      "maximum": 1.0156523991710502
+    },
+    {
+      "label": "labels\\train\\MaizeST (64).txt",
+      "line": 1,
+      "minimum": -0.00515334338863751,
+      "maximum": 0.08301282051282052
+    },
+    {
+      "label": "labels\\train\\MaizeST (64).txt",
+      "line": 7,
+      "minimum": -0.005679313602015101,
+      "maximum": 0.16267224774040598
+    },
+    {
+      "label": "labels\\train\\MaizeST (65).txt",
+      "line": 27,
+      "minimum": 0.7048649324088851,
+      "maximum": 1.013013037885875
+    },
+    {
+      "label": "labels\\train\\MaizeST (65).txt",
+      "line": 30,
+      "minimum": -0.004434907010014181,
+      "maximum": 0.7755477011977896
+    },
+    {
+      "label": "labels\\train\\MaizeST (65).txt",
+      "line": 31,
+      "minimum": -0.020697307780620497,
+      "maximum": 0.9857432952187634
+    },
+    {
+      "label": "labels\\train\\MaizeST (66).txt",
+      "line": 34,
+      "minimum": 0.7989006477879075,
+      "maximum": 1.0062433160579138
+    },
+    {
+      "label": "labels\\train\\MaizeST (67).txt",
+      "line": 1,
+      "minimum": -0.00197616060225847,
+      "maximum": 0.19561263233858997
+    },
+    {
+      "label": "labels\\train\\MaizeST (67).txt",
+      "line": 11,
+      "minimum": 0.011040219615528825,
+      "maximum": 1.0028231157112526
+    },
+    {
+      "label": "labels\\train\\MaizeST (67).txt",
+      "line": 35,
+      "minimum": 0.10720823906485664,
+      "maximum": 1.0059200603318252
+    },
+    {
+      "label": "labels\\train\\MaizeST (68).txt",
+      "line": 1,
+      "minimum": -0.003872549019607839,
+      "maximum": 0.08483333333333334
+    },
+    {
+      "label": "labels\\train\\MaizeST (68).txt",
+      "line": 4,
+      "minimum": -0.0020650132331596787,
+      "maximum": 0.6150425586598937
+    },
+    {
+      "label": "labels\\train\\MaizeST (68).txt",
+      "line": 33,
+      "minimum": 0.1960951576576577,
+      "maximum": 1.0063692368839428
+    },
+    {
+      "label": "labels\\train\\MaizeST (69).txt",
+      "line": 2,
+      "minimum": -0.001534622858152253,
+      "maximum": 0.390040822072072
+    },
+    {
+      "label": "labels\\train\\MaizeST (69).txt",
+      "line": 3,
+      "minimum": -0.0017114713741716106,
+      "maximum": 0.5515305792604086
+    },
+    {
+      "label": "labels\\train\\MaizeST (69).txt",
+      "line": 4,
+      "minimum": -0.0005831071194508362,
+      "maximum": 0.7497051083005152
+    },
+    {
+      "label": "labels\\train\\MaizeST (69).txt",
+      "line": 5,
+      "minimum": -0.0029924664253800906,
+      "maximum": 0.9539263226842462
+    },
+    {
+      "label": "labels\\train\\MaizeST (7).txt",
+      "line": 4,
+      "minimum": -0.005488782051282027,
+      "maximum": 0.16804927099044745
+    },
+    {
+      "label": "labels\\train\\MaizeST (7).txt",
+      "line": 5,
+      "minimum": -0.005068357618276669,
+      "maximum": 0.06617641437308869
+    },
+    {
+      "label": "labels\\train\\MaizeST (70).txt",
+      "line": 1,
+      "minimum": -0.0024080614109308457,
+      "maximum": 0.12582766572858037
+    },
+    {
+      "label": "labels\\train\\MaizeST (70).txt",
+      "line": 3,
+      "minimum": -0.006850542314007301,
+      "maximum": 0.43652913733685295
+    },
+    {
+      "label": "labels\\train\\MaizeST (70).txt",
+      "line": 51,
+      "minimum": -0.0014475574712642233,
+      "maximum": 0.9086756254225825
+    },
+    {
+      "label": "labels\\train\\MaizeST (72).txt",
+      "line": 4,
+      "minimum": -0.0008169934640521947,
+      "maximum": 0.7141666666666666
+    },
+    {
+      "label": "labels\\train\\MaizeST (72).txt",
+      "line": 19,
+      "minimum": 0.3459956279809221,
+      "maximum": 1.007891328828829
+    },
+    {
+      "label": "labels\\train\\MaizeST (73).txt",
+      "line": 44,
+      "minimum": 0.15732669016630502,
+      "maximum": 1.0082842428366865
+    },
+    {
+      "label": "labels\\train\\MaizeST (77).txt",
+      "line": 29,
+      "minimum": 0.8800813008130084,
+      "maximum": 1.004395325203252
+    },
+    {
+      "label": "labels\\train\\MaizeST (78).txt",
+      "line": 7,
+      "minimum": -0.0035269600757330457,
+      "maximum": 0.7662519875686615
+    },
+    {
+      "label": "labels\\train\\MaizeST (78).txt",
+      "line": 34,
+      "minimum": -0.006874290578887473,
+      "maximum": 0.9009450602034227
+    },
+    {
+      "label": "labels\\train\\MaizeST (79).txt",
+      "line": 13,
+      "minimum": 0.1364426851189494,
+      "maximum": 1.0087391838166513
+    },
+    {
+      "label": "labels\\train\\MaizeST (8).txt",
+      "line": 10,
+      "minimum": -0.0030805386178861527,
+      "maximum": 0.22992388012115417
+    },
+    {
+      "label": "labels\\train\\MaizeST (8).txt",
+      "line": 45,
+      "minimum": 0.7702913851351354,
+      "maximum": 1.0049130012365306
+    },
+    {
+      "label": "labels\\train\\MaizeST (80).txt",
+      "line": 23,
+      "minimum": -0.006180993690851485,
+      "maximum": 0.9233044164037855
+    },
+    {
+      "label": "labels\\train\\MaizeST (80).txt",
+      "line": 24,
+      "minimum": 0.029148175542406386,
+      "maximum": 1.008583265653401
+    },
+    {
+      "label": "labels\\train\\MaizeST (80).txt",
+      "line": 31,
+      "minimum": -0.015244879526847827,
+      "maximum": 0.8784399764735018
+    },
+    {
+      "label": "labels\\train\\MaizeST (80).txt",
+      "line": 32,
+      "minimum": 0.4383257941117801,
+      "maximum": 1.0236974491322564
+    },
+    {
+      "label": "labels\\train\\MaizeST (80).txt",
+      "line": 33,
+      "minimum": 0.7695281364578352,
+      "maximum": 1.0114142455762796
+    },
+    {
+      "label": "labels\\train\\MaizeST (81).txt",
+      "line": 22,
+      "minimum": 0.6277911619710457,
+      "maximum": 1.0010967718998862
+    },
+    {
+      "label": "labels\\train\\MaizeST (83).txt",
+      "line": 1,
+      "minimum": -0.0010918059570188764,
+      "maximum": 0.6200875149188325
+    },
+    {
+      "label": "labels\\train\\MaizeST (83).txt",
+      "line": 12,
+      "minimum": -0.00901286594701294,
+      "maximum": 0.48451050336900525
+    },
+    {
+      "label": "labels\\train\\MaizeST (83).txt",
+      "line": 17,
+      "minimum": -0.009411905053536196,
+      "maximum": 0.7956960079385739
+    },
+    {
+      "label": "labels\\train\\MaizeST (83).txt",
+      "line": 30,
+      "minimum": 0.09175560946027904,
+      "maximum": 1.0172111254295535
+    },
+    {
+      "label": "labels\\train\\MaizeST (85).txt",
+      "line": 4,
+      "minimum": -0.012399663356495165,
+      "maximum": 0.35388943687230984
+    },
+    {
+      "label": "labels\\train\\MaizeST (85).txt",
+      "line": 31,
+      "minimum": 0.7473667452830192,
+      "maximum": 1.0018736897274634
+    },
+    {
+      "label": "labels\\train\\MaizeST (86).txt",
+      "line": 18,
+      "minimum": -0.00969799317943331,
+      "maximum": 0.4277908085234794
+    },
+    {
+      "label": "labels\\train\\MaizeST (86).txt",
+      "line": 25,
+      "minimum": 0.6940837733290058,
+      "maximum": 1.0014323442336162
+    },
+    {
+      "label": "labels\\train\\MaizeST (86).txt",
+      "line": 32,
+      "minimum": -0.0013447398190045293,
+      "maximum": 0.6076401827699405
+    },
+    {
+      "label": "labels\\train\\MaizeST (87).txt",
+      "line": 25,
+      "minimum": -0.0015581837016574636,
+      "maximum": 0.5759792637128518
+    },
+    {
+      "label": "labels\\train\\MaizeST (88).txt",
+      "line": 14,
+      "minimum": -0.00820392606583918,
+      "maximum": 0.09477401511063141
+    },
+    {
+      "label": "labels\\train\\MaizeST (88).txt",
+      "line": 41,
+      "minimum": 0.219279071470416,
+      "maximum": 1.000540594093525
+    },
+    {
+      "label": "labels\\train\\MaizeST (88).txt",
+      "line": 42,
+      "minimum": 0.3401753860489885,
+      "maximum": 1.002450197331329
+    },
+    {
+      "label": "labels\\train\\MaizeST (88).txt",
+      "line": 44,
+      "minimum": 0.4613057477893119,
+      "maximum": 1.0026372549019607
+    },
+    {
+      "label": "labels\\train\\MaizeST (89).txt",
+      "line": 35,
+      "minimum": 0.05143158783783785,
+      "maximum": 1.0098955573220278
+    },
+    {
+      "label": "labels\\train\\MaizeST (89).txt",
+      "line": 36,
+      "minimum": 0.8629671391752578,
+      "maximum": 1.0012128562765312
+    },
+    {
+      "label": "labels\\train\\MaizeST (91).txt",
+      "line": 5,
+      "minimum": -0.00487288968377191,
+      "maximum": 0.7974643960908788
+    },
+    {
+      "label": "labels\\train\\MaizeST (93).txt",
+      "line": 13,
+      "minimum": -0.0033963250532158596,
+      "maximum": 0.6112461142993784
+    },
+    {
+      "label": "labels\\train\\MaizeST (93).txt",
+      "line": 14,
+      "minimum": 0.2006077634305755,
+      "maximum": 1.0014227642276423
+    },
+    {
+      "label": "labels\\train\\MaizeST (94).txt",
+      "line": 1,
+      "minimum": -0.004648180168996178,
+      "maximum": 0.16176276615790466
+    },
+    {
+      "label": "labels\\train\\MaizeST (95).txt",
+      "line": 1,
+      "minimum": -0.002122190339550457,
+      "maximum": 0.32586331300813004
+    },
+    {
+      "label": "labels\\train\\MaizeST (95).txt",
+      "line": 10,
+      "minimum": 0.2632091012848978,
+      "maximum": 1.0082159504320145
+    },
+    {
+      "label": "labels\\train\\MaizeST (95).txt",
+      "line": 17,
+      "minimum": 0.6812028735632185,
+      "maximum": 1.0035874464728416
+    },
+    {
+      "label": "labels\\train\\MaizeST (95).txt",
+      "line": 22,
+      "minimum": -0.005827702702702701,
+      "maximum": 0.1492558735205794
+    },
+    {
+      "label": "labels\\train\\MaizeST (95).txt",
+      "line": 28,
+      "minimum": -0.0077043269230768095,
+      "maximum": 0.7285162141779788
+    },
+    {
+      "label": "labels\\train\\MaizeST (97).txt",
+      "line": 2,
+      "minimum": -0.0156574362396204,
+      "maximum": 0.15335156304514688
+    },
+    {
+      "label": "labels\\train\\MaizeST (97).txt",
+      "line": 14,
+      "minimum": 0.5519285208775653,
+      "maximum": 1.003987526539278
+    },
+    {
+      "label": "labels\\train\\MaizeST (97).txt",
+      "line": 22,
+      "minimum": -0.0052891562916851,
+      "maximum": 0.7110974521719166
+    },
+    {
+      "label": "labels\\train\\MaizeST (97).txt",
+      "line": 28,
+      "minimum": 0.7271273252890901,
+      "maximum": 1.0060133136094673
+    },
+    {
+      "label": "labels\\train\\MaizeST (98).txt",
+      "line": 1,
+      "minimum": -0.0005800513698630031,
+      "maximum": 0.12529602023457784
+    },
+    {
+      "label": "labels\\train\\MST (1).txt",
+      "line": 66,
+      "minimum": 0.7190016899180208,
+      "maximum": 1.00392336641258
+    },
+    {
+      "label": "labels\\train\\MST (1).txt",
+      "line": 112,
+      "minimum": -0.0017885532591415208,
+      "maximum": 0.6104050741918389
+    },
+    {
+      "label": "labels\\train\\MST (1).txt",
+      "line": 140,
+      "minimum": -0.0026117836637416787,
+      "maximum": 0.4412780305492363
+    },
+    {
+      "label": "labels\\train\\MST (11).txt",
+      "line": 97,
+      "minimum": 0.8787377450980393,
+      "maximum": 1.0076797385620915
+    },
+    {
+      "label": "labels\\train\\MST (11).txt",
+      "line": 110,
+      "minimum": 0.8938469011998423,
+      "maximum": 1.0041267936488523
+    },
+    {
+      "label": "labels\\train\\MST (11).txt",
+      "line": 124,
+      "minimum": 0.4414594159861421,
+      "maximum": 1.0002934080090833
+    },
+    {
+      "label": "labels\\train\\MST (11).txt",
+      "line": 150,
+      "minimum": 0.0857227233676976,
+      "maximum": 1.0001179165824408
+    },
+    {
+      "label": "labels\\train\\MST (13).txt",
+      "line": 1,
+      "minimum": 0.10171059068117899,
+      "maximum": 1.0062743739214328
+    },
+    {
+      "label": "labels\\train\\MST (13).txt",
+      "line": 25,
+      "minimum": -0.004183127348289866,
+      "maximum": 0.19662095429669088
+    },
+    {
+      "label": "labels\\train\\MST (13).txt",
+      "line": 69,
+      "minimum": 0.4482792298141965,
+      "maximum": 1.002210163541399
+    },
+    {
+      "label": "labels\\train\\MST (13).txt",
+      "line": 81,
+      "minimum": -0.0024462119478141408,
+      "maximum": 0.43474443522545203
+    },
+    {
+      "label": "labels\\train\\MST (14).txt",
+      "line": 64,
+      "minimum": 0.5466533062361222,
+      "maximum": 1.0003822306273757
+    },
+    {
+      "label": "labels\\train\\MST (14).txt",
+      "line": 157,
+      "minimum": -0.001136791496509969,
+      "maximum": 0.0864902829669534
+    },
+    {
+      "label": "labels\\train\\MST (15).txt",
+      "line": 18,
+      "minimum": -0.0007374203624667228,
+      "maximum": 0.44916986247706236
+    },
+    {
+      "label": "labels\\train\\MST (16).txt",
+      "line": 51,
+      "minimum": 0.22438345806351545,
+      "maximum": 1.0022245164820487
+    },
+    {
+      "label": "labels\\train\\MST (17).txt",
+      "line": 13,
+      "minimum": -0.00046752068810891205,
+      "maximum": 0.590244656421127
+    },
+    {
+      "label": "labels\\train\\MST (17).txt",
+      "line": 64,
+      "minimum": -0.0016399240724060263,
+      "maximum": 0.5123426073647731
+    },
+    {
+      "label": "labels\\train\\MST (18).txt",
+      "line": 18,
+      "minimum": -0.006559976931949182,
+      "maximum": 0.3700655997693194
+    },
+    {
+      "label": "labels\\train\\MST (18).txt",
+      "line": 125,
+      "minimum": 0.47786812764321424,
+      "maximum": 1.000632929642445
+    },
+    {
+      "label": "labels\\train\\MST (18).txt",
+      "line": 146,
+      "minimum": -0.004505478662053092,
+      "maximum": 0.4360131920415225
+    },
+    {
+      "label": "labels\\train\\MST (19).txt",
+      "line": 48,
+      "minimum": -0.0004449518193584869,
+      "maximum": 0.8555543320628987
+    },
+    {
+      "label": "labels\\train\\MST (19).txt",
+      "line": 162,
+      "minimum": 0.5400180816764377,
+      "maximum": 1.012778938152524
+    },
+    {
+      "label": "labels\\train\\MST (2).txt",
+      "line": 81,
+      "minimum": -0.008156862745097977,
+      "maximum": 0.6044914215686271
+    },
+    {
+      "label": "labels\\train\\MST (2).txt",
+      "line": 133,
+      "minimum": -0.007202606084734897,
+      "maximum": 0.9134909674529709
+    },
+    {
+      "label": "labels\\train\\MST (3).txt",
+      "line": 61,
+      "minimum": 0.4188711627184811,
+      "maximum": 1.0000545278443203
+    },
+    {
+      "label": "labels\\train\\MST (34).txt",
+      "line": 20,
+      "minimum": -0.0012260833665508558,
+      "maximum": 0.29124353839632017
+    },
+    {
+      "label": "labels\\train\\MST (34).txt",
+      "line": 30,
+      "minimum": -0.004648773700899467,
+      "maximum": 0.21757183071248304
+    },
+    {
+      "label": "labels\\train\\MST (34).txt",
+      "line": 87,
+      "minimum": 0.8474713055954087,
+      "maximum": 1.0074625378606725
+    },
+    {
+      "label": "labels\\train\\MST (34).txt",
+      "line": 106,
+      "minimum": -0.004634681303662584,
+      "maximum": 0.8288570908970673
+    },
+    {
+      "label": "labels\\train\\MST (35).txt",
+      "line": 4,
+      "minimum": -0.0006318128597107923,
+      "maximum": 0.8318656310295356
+    },
+    {
+      "label": "labels\\train\\MST (36).txt",
+      "line": 16,
+      "minimum": -0.0006043513295728905,
+      "maximum": 0.36304167785835795
+    },
+    {
+      "label": "labels\\train\\MST (36).txt",
+      "line": 23,
+      "minimum": -0.0049346405228758335,
+      "maximum": 0.19029411764705884
+    },
+    {
+      "label": "labels\\train\\MST (36).txt",
+      "line": 38,
+      "minimum": 0.15744485294117652,
+      "maximum": 1.002001633986928
+    },
+    {
+      "label": "labels\\train\\MST (36).txt",
+      "line": 88,
+      "minimum": -0.0017156862745098225,
+      "maximum": 0.5681372549019609
+    },
+    {
+      "label": "labels\\train\\MST (37).txt",
+      "line": 1,
+      "minimum": 0.1577876433592305,
+      "maximum": 1.001364224935257
+    },
+    {
+      "label": "labels\\train\\MST (37).txt",
+      "line": 20,
+      "minimum": -0.0017769607843137116,
+      "maximum": 0.3637254901960784
+    },
+    {
+      "label": "labels\\train\\MST (37).txt",
+      "line": 25,
+      "minimum": -0.004808823529411738,
+      "maximum": 0.18992647058823525
+    },
+    {
+      "label": "labels\\train\\MST (37).txt",
+      "line": 81,
+      "minimum": -0.0024601600940000533,
+      "maximum": 0.5694192002643753
+    },
+    {
+      "label": "labels\\train\\MST (38).txt",
+      "line": 54,
+      "minimum": 0.4336245522159847,
+      "maximum": 1.0003954515337516
+    },
+    {
+      "label": "labels\\train\\MST (38).txt",
+      "line": 76,
+      "minimum": 0.4917476866006278,
+      "maximum": 1.0007210264563204
+    },
+    {
+      "label": "labels\\train\\MST (38).txt",
+      "line": 92,
+      "minimum": 0.6669730392156863,
+      "maximum": 1.0025326797385623
+    },
+    {
+      "label": "labels\\train\\MST (38).txt",
+      "line": 119,
+      "minimum": 0.839273498610355,
+      "maximum": 1.0014839593898937
+    },
+    {
+      "label": "labels\\train\\MST (39).txt",
+      "line": 15,
+      "minimum": -0.004133056844988963,
+      "maximum": 0.18961858136958964
+    },
+    {
+      "label": "labels\\train\\MST (4).txt",
+      "line": 114,
+      "minimum": 0.8695735294117647,
+      "maximum": 1.0015522875816993
+    },
+    {
+      "label": "labels\\train\\MST (41).txt",
+      "line": 26,
+      "minimum": -0.0021024594809021763,
+      "maximum": 0.19524679814122184
+    },
+    {
+      "label": "labels\\train\\MST (41).txt",
+      "line": 27,
+      "minimum": 0.332322453736996,
+      "maximum": 1.0023685819070907
+    },
+    {
+      "label": "labels\\train\\MST (42).txt",
+      "line": 3,
+      "minimum": 0.9044815327120949,
+      "maximum": 1.0033399663495761
+    },
+    {
+      "label": "labels\\train\\MST (42).txt",
+      "line": 65,
+      "minimum": 0.5803093265431859,
+      "maximum": 1.0028248074114288
+    },
+    {
+      "label": "labels\\train\\MST (42).txt",
+      "line": 126,
+      "minimum": -0.0010575296108290872,
+      "maximum": 0.19447347466905546
+    },
+    {
+      "label": "labels\\train\\MST (43).txt",
+      "line": 1,
+      "minimum": 0.06986041367766618,
+      "maximum": 1.0112486051331104
+    },
+    {
+      "label": "labels\\train\\MST (43).txt",
+      "line": 47,
+      "minimum": 0.26277255912023534,
+      "maximum": 1.0137239645804665
+    },
+    {
+      "label": "labels\\train\\MST (43).txt",
+      "line": 96,
+      "minimum": -0.0013815195714513876,
+      "maximum": 0.5416560903314556
+    },
+    {
+      "label": "labels\\train\\MST (44).txt",
+      "line": 139,
+      "minimum": -0.0010212418300653595,
+      "maximum": 0.6138174019607843
+    },
+    {
+      "label": "labels\\train\\MST (45).txt",
+      "line": 141,
+      "minimum": -0.006490927002891771,
+      "maximum": 0.8994978866749295
+    },
+    {
+      "label": "labels\\train\\MST (46).txt",
+      "line": 17,
+      "minimum": -0.0027222274260022008,
+      "maximum": 0.6394938283168895
+    },
+    {
+      "label": "labels\\train\\MST (46).txt",
+      "line": 49,
+      "minimum": 0.10471135196144626,
+      "maximum": 1.0088018495716988
+    },
+    {
+      "label": "labels\\train\\MST (46).txt",
+      "line": 62,
+      "minimum": 0.6610716383931853,
+      "maximum": 1.0014010519938312
+    },
+    {
+      "label": "labels\\train\\MST (46).txt",
+      "line": 93,
+      "minimum": -0.010711010249097954,
+      "maximum": 0.83926675185267
+    },
+    {
+      "label": "labels\\train\\MST (46).txt",
+      "line": 94,
+      "minimum": -0.006736278986480401,
+      "maximum": 0.9013816142895512
+    },
+    {
+      "label": "labels\\train\\MST (46).txt",
+      "line": 130,
+      "minimum": -0.0117989985382029,
+      "maximum": 0.4067405502663493
+    },
+    {
+      "label": "labels\\train\\MST (47).txt",
+      "line": 5,
+      "minimum": -0.0040131867443462445,
+      "maximum": 0.9600064733028463
+    },
+    {
+      "label": "labels\\train\\MST (47).txt",
+      "line": 92,
+      "minimum": -0.0075242628537560904,
+      "maximum": 0.16256806563935394
+    },
+    {
+      "label": "labels\\train\\MST (47).txt",
+      "line": 93,
+      "minimum": -0.006336222118017536,
+      "maximum": 0.24768388865732296
+    },
+    {
+      "label": "labels\\train\\MST (47).txt",
+      "line": 97,
+      "minimum": -0.0008986928104575581,
+      "maximum": 0.3808823529411765
+    },
+    {
+      "label": "labels\\train\\MST (47).txt",
+      "line": 109,
+      "minimum": -0.0028506764764552957,
+      "maximum": 0.5274140176717005
+    },
+    {
+      "label": "labels\\train\\MST (48).txt",
+      "line": 86,
+      "minimum": 0.1488970588235295,
+      "maximum": 1.0004595588235294
+    },
+    {
+      "label": "labels\\train\\MST (49).txt",
+      "line": 29,
+      "minimum": 0.7306672453050317,
+      "maximum": 1.00837739766412
+    },
+    {
+      "label": "labels\\train\\MST (49).txt",
+      "line": 31,
+      "minimum": 0.9084163720132862,
+      "maximum": 1.0072524911603986
+    },
+    {
+      "label": "labels\\train\\MST (49).txt",
+      "line": 74,
+      "minimum": -0.0015211337453269241,
+      "maximum": 0.06308890287632563
+    },
+    {
+      "label": "labels\\train\\MST (49).txt",
+      "line": 80,
+      "minimum": -0.005660147520876284,
+      "maximum": 0.6006008524875245
+    },
+    {
+      "label": "labels\\train\\MST (5).txt",
+      "line": 146,
+      "minimum": 0.09726273229006573,
+      "maximum": 1.0080913402574014
+    },
+    {
+      "label": "labels\\train\\MST (5).txt",
+      "line": 148,
+      "minimum": -0.0008167252537262052,
+      "maximum": 0.13162772796080952
+    },
+    {
+      "label": "labels\\train\\MST (54).txt",
+      "line": 1,
+      "minimum": 0.06077488687782815,
+      "maximum": 1.0023504273504276
+    },
+    {
+      "label": "labels\\train\\MST (54).txt",
+      "line": 24,
+      "minimum": -0.00011040452216922947,
+      "maximum": 0.07325616057233705
+    },
+    {
+      "label": "labels\\train\\MST (54).txt",
+      "line": 60,
+      "minimum": 0.28863307618129214,
+      "maximum": 1.0000910746812386
+    },
+    {
+      "label": "labels\\train\\MST (55).txt",
+      "line": 1,
+      "minimum": 0.10358142359277647,
+      "maximum": 1.0079550521585057
+    },
+    {
+      "label": "labels\\train\\MST (55).txt",
+      "line": 2,
+      "minimum": -0.00431163318986129,
+      "maximum": 0.9050593814761678
+    },
+    {
+      "label": "labels\\train\\MST (55).txt",
+      "line": 59,
+      "minimum": -0.004479107937104557,
+      "maximum": 0.6485769827100168
+    },
+    {
+      "label": "labels\\train\\MST (55).txt",
+      "line": 98,
+      "minimum": 0.21420219463932358,
+      "maximum": 1.0002543735384062
+    },
+    {
+      "label": "labels\\train\\MST (55).txt",
+      "line": 106,
+      "minimum": -0.00019325482789904163,
+      "maximum": 0.9456236460589902
+    },
+    {
+      "label": "labels\\train\\MST (6).txt",
+      "line": 78,
+      "minimum": -0.0005750176928520238,
+      "maximum": 0.5455499875109279
+    },
+    {
+      "label": "labels\\train\\MST (6).txt",
+      "line": 110,
+      "minimum": 0.9078555908024057,
+      "maximum": 1.0037808868351996
+    },
+    {
+      "label": "labels\\train\\MST (6).txt",
+      "line": 118,
+      "minimum": 0.6962262187252822,
+      "maximum": 1.000200605719995
+    },
+    {
+      "label": "labels\\train\\MST (6).txt",
+      "line": 135,
+      "minimum": 0.47386380202638706,
+      "maximum": 1.0013712734164297
+    },
+    {
+      "label": "labels\\train\\MST (7).txt",
+      "line": 121,
+      "minimum": 0.5337009803921569,
+      "maximum": 1.0038987999571414
+    },
+    {
+      "label": "labels\\train\\MST (7).txt",
+      "line": 136,
+      "minimum": -0.0030648539342073,
+      "maximum": 0.49409598093381013
+    },
+    {
+      "label": "labels\\train\\MST (9).txt",
+      "line": 5,
+      "minimum": -0.0010723039215686275,
+      "maximum": 0.8184232026143793
+    },
+    {
+      "label": "labels\\train\\MST (9).txt",
+      "line": 15,
+      "minimum": -0.0021759509153133484,
+      "maximum": 0.5486607974570799
+    },
+    {
+      "label": "labels\\train\\MST (9).txt",
+      "line": 67,
+      "minimum": -0.0008460200949241005,
+      "maximum": 0.43099396387671185
+    },
+    {
+      "label": "labels\\train\\MST (9).txt",
+      "line": 93,
+      "minimum": 0.586018598615917,
+      "maximum": 1.0006007304882738
+    },
+    {
+      "label": "labels\\train\\MST (9).txt",
+      "line": 150,
+      "minimum": 0.9039522058823529,
+      "maximum": 1.0008169934640527
+    },
+    {
+      "label": "labels\\train\\MST(large) (10).txt",
+      "line": 7,
+      "minimum": -0.01658297966837734,
+      "maximum": 0.9937848181778306
+    },
+    {
+      "label": "labels\\train\\MST(large) (5).txt",
+      "line": 4,
+      "minimum": -0.01231390380688651,
+      "maximum": 0.2691084398571602
+    },
+    {
+      "label": "labels\\train\\MST(large) (6).txt",
+      "line": 6,
+      "minimum": 0.37936081648827813,
+      "maximum": 1.000924614650726
+    },
+    {
+      "label": "labels\\train\\MST(large) (7).txt",
+      "line": 7,
+      "minimum": 0.7347516414822809,
+      "maximum": 1.017205582538826
+    },
+    {
+      "label": "labels\\train\\MST(large) (7).txt",
+      "line": 8,
+      "minimum": 0.6049245112826429,
+      "maximum": 1.004032749977819
+    },
+    {
+      "label": "labels\\train\\MST(large) (8).txt",
+      "line": 8,
+      "minimum": -0.01037344398340251,
+      "maximum": 0.8941158673012773
+    },
+    {
+      "label": "labels\\train\\R-JT (2).txt",
+      "line": 48,
+      "minimum": -4.1159257739674345e-06,
+      "maximum": 0.5439158853484871
+    },
+    {
+      "label": "labels\\train\\R-JT (30).txt",
+      "line": 49,
+      "minimum": -7.91822188279394e-05,
+      "maximum": 0.5504478105840307
+    },
+    {
+      "label": "labels\\train\\R-JT (31).txt",
+      "line": 44,
+      "minimum": -0.002185792349726776,
+      "maximum": 0.5344183480453972
+    },
+    {
+      "label": "labels\\train\\R-JT (4).txt",
+      "line": 42,
+      "minimum": -0.005639140271493222,
+      "maximum": 0.2652205882352941
+    },
+    {
+      "label": "labels\\train\\R-JT (5).txt",
+      "line": 11,
+      "minimum": -0.010335305719921086,
+      "maximum": 0.26786982248520713
+    },
+    {
+      "label": "labels\\train\\R-JT (8).txt",
+      "line": 23,
+      "minimum": -0.004288240495136965,
+      "maximum": 0.5932029177718832
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (10).txt",
+      "line": 69,
+      "minimum": 0.7649149609167991,
+      "maximum": 1.0010130477444354
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (105).txt",
+      "line": 46,
+      "minimum": 0.9329747267759564,
+      "maximum": 1.0017610143442623
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (107).txt",
+      "line": 57,
+      "minimum": 0.2933708639705882,
+      "maximum": 1.002355238970588
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (107).txt",
+      "line": 58,
+      "minimum": 0.2222952638618677,
+      "maximum": 1.0012767509727625
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (108).txt",
+      "line": 2,
+      "minimum": -0.00945269337016589,
+      "maximum": 0.8216046918162985
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (108).txt",
+      "line": 3,
+      "minimum": -0.0050440436241610724,
+      "maximum": 0.7016437709731544
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (108).txt",
+      "line": 5,
+      "minimum": -0.001207766412163876,
+      "maximum": 0.44676663750489426
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (11).txt",
+      "line": 14,
+      "minimum": -0.0013615982710651862,
+      "maximum": 0.36239732379438255
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (11).txt",
+      "line": 43,
+      "minimum": -0.001801361908783744,
+      "maximum": 0.544212767454955
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (111).txt",
+      "line": 20,
+      "minimum": 0.33406650641025654,
+      "maximum": 1.0003710937499999
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (115).txt",
+      "line": 56,
+      "minimum": -0.0031801812267657215,
+      "maximum": 0.901070709417596
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (117).txt",
+      "line": 7,
+      "minimum": -0.001755668688619284,
+      "maximum": 0.6768483603227903
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (119).txt",
+      "line": 1,
+      "minimum": -0.0005438169313146187,
+      "maximum": 0.063062569239291
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (119).txt",
+      "line": 54,
+      "minimum": 0.6253517015124556,
+      "maximum": 1.0023794298635824
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (12).txt",
+      "line": 2,
+      "minimum": -0.00295198344748863,
+      "maximum": 0.5805959155922643
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (12).txt",
+      "line": 49,
+      "minimum": 0.45872289105191255,
+      "maximum": 1.0002361360143444
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (12).txt",
+      "line": 80,
+      "minimum": 0.7052705575569704,
+      "maximum": 1.0021974838025025
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (120).txt",
+      "line": 7,
+      "minimum": 0.08331091028305637,
+      "maximum": 1.0002916929557601
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (120).txt",
+      "line": 53,
+      "minimum": -0.002763038609215014,
+      "maximum": 0.5955831377986348
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (120).txt",
+      "line": 58,
+      "minimum": -0.0015771615281501353,
+      "maximum": 0.783958193699732
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (121).txt",
+      "line": 40,
+      "minimum": 0.3336620771452145,
+      "maximum": 1.001619546720297
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (124).txt",
+      "line": 25,
+      "minimum": -0.002358774038461492,
+      "maximum": 0.47709334935897435
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (125).txt",
+      "line": 19,
+      "minimum": -0.0006160370291095904,
+      "maximum": 0.3019174514840183
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (126).txt",
+      "line": 19,
+      "minimum": -0.0007823420027955252,
+      "maximum": 0.21235190362087328
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (127).txt",
+      "line": 58,
+      "minimum": 0.48026683395643693,
+      "maximum": 1.0107578497507588
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (128).txt",
+      "line": 28,
+      "minimum": -0.00014538711376405056,
+      "maximum": 0.3319837020131086
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (129).txt",
+      "line": 69,
+      "minimum": -0.0044693086016733274,
+      "maximum": 0.9747282264198783
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (13).txt",
+      "line": 84,
+      "minimum": 0.8031045433291774,
+      "maximum": 1.000532116973192
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (131).txt",
+      "line": 10,
+      "minimum": 0.025023437500000394,
+      "maximum": 1.0046582031249998
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (132).txt",
+      "line": 1,
+      "minimum": -0.008658690176322445,
+      "maximum": 0.9349934075881612
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (136).txt",
+      "line": 19,
+      "minimum": -0.00043498225709716256,
+      "maximum": 0.2260395321038251
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (136).txt",
+      "line": 38,
+      "minimum": 0.7574743899631676,
+      "maximum": 1.000451862482735
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (137).txt",
+      "line": 1,
+      "minimum": -0.004980822227706498,
+      "maximum": 0.9717543998334156
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (137).txt",
+      "line": 21,
+      "minimum": 0.3579776422764227,
+      "maximum": 1.0018995331554879
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (138).txt",
+      "line": 1,
+      "minimum": -0.002642842409240916,
+      "maximum": 0.9176835163985149
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (138).txt",
+      "line": 15,
+      "minimum": -0.0025073902027027,
+      "maximum": 0.26896818693693697
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (138).txt",
+      "line": 16,
+      "minimum": -0.002561173349056603,
+      "maximum": 0.3587116745283019
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (141).txt",
+      "line": 1,
+      "minimum": -0.00044907029700924617,
+      "maximum": 0.09960937500000001
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (141).txt",
+      "line": 10,
+      "minimum": -0.0004430368405963104,
+      "maximum": 0.24132920011467893
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (15).txt",
+      "line": 1,
+      "minimum": -0.00010479194456795386,
+      "maximum": 0.3618066362827923
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (15).txt",
+      "line": 7,
+      "minimum": -0.0011613540227900518,
+      "maximum": 0.10034674263351752
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (17).txt",
+      "line": 3,
+      "minimum": -0.0019523545364890094,
+      "maximum": 0.8302520571375739
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (17).txt",
+      "line": 7,
+      "minimum": -0.005700584349593492,
+      "maximum": 0.4969035823170732
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (18).txt",
+      "line": 2,
+      "minimum": -0.01106097341954008,
+      "maximum": 0.8597353178879309
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (18).txt",
+      "line": 51,
+      "minimum": 0.9133300781249999,
+      "maximum": 1.0071614583333337
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (18).txt",
+      "line": 53,
+      "minimum": 0.814453125,
+      "maximum": 1.0041666666666667
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (23).txt",
+      "line": 76,
+      "minimum": -0.004609949448529438,
+      "maximum": 0.8969439338235294
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (24).txt",
+      "line": 1,
+      "minimum": -0.00020621229260934607,
+      "maximum": 0.994859569428733
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (24).txt",
+      "line": 2,
+      "minimum": -0.005150888480391987,
+      "maximum": 0.9099264705882352
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (24).txt",
+      "line": 3,
+      "minimum": -0.003113944575471613,
+      "maximum": 0.820358564268868
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (25).txt",
+      "line": 44,
+      "minimum": -0.0029890730574324356,
+      "maximum": 0.4364812077702703
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (27).txt",
+      "line": 30,
+      "minimum": -0.0024940462360594495,
+      "maximum": 0.4240653074659233
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (27).txt",
+      "line": 40,
+      "minimum": -0.0009544683257918067,
+      "maximum": 0.541015625
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (31).txt",
+      "line": 79,
+      "minimum": 0.39741636954697984,
+      "maximum": 1.0046892477628637
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (32).txt",
+      "line": 16,
+      "minimum": -0.0022949218750000083,
+      "maximum": 0.35735677083333334
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (39).txt",
+      "line": 48,
+      "minimum": 0.9506820049823754,
+      "maximum": 1.0051038277295736
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (4).txt",
+      "line": 7,
+      "minimum": -0.0030244537164487253,
+      "maximum": 0.6595987423649345
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (40).txt",
+      "line": 52,
+      "minimum": -0.0019074884506718806,
+      "maximum": 0.8625045338271228
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (42).txt",
+      "line": 19,
+      "minimum": -0.001534224195710459,
+      "maximum": 0.33299611818588026
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (42).txt",
+      "line": 70,
+      "minimum": -0.000394438042299345,
+      "maximum": 0.828963869305857
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (44).txt",
+      "line": 61,
+      "minimum": -0.0006819100215517335,
+      "maximum": 0.7369207974137932
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (45).txt",
+      "line": 1,
+      "minimum": -2.780401335949571e-05,
+      "maximum": 0.74609375
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (46).txt",
+      "line": 22,
+      "minimum": 0.35227496642923883,
+      "maximum": 1.0018197085911957
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (46).txt",
+      "line": 64,
+      "minimum": 0.7630731851374573,
+      "maximum": 1.000403712951031
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (47).txt",
+      "line": 35,
+      "minimum": -0.0012167008196720952,
+      "maximum": 0.37294548326502736
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (47).txt",
+      "line": 65,
+      "minimum": 0.960447391502079,
+      "maximum": 1.0003384469204784
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (49).txt",
+      "line": 20,
+      "minimum": -0.0008771387160633488,
+      "maximum": 0.32256610576923084
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (50).txt",
+      "line": 61,
+      "minimum": -0.0012496802523874403,
+      "maximum": 0.9611684288312868
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (51).txt",
+      "line": 1,
+      "minimum": -0.002831359443402126,
+      "maximum": 0.9761713253400564
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (51).txt",
+      "line": 26,
+      "minimum": -0.004461772543034426,
+      "maximum": 0.8136431019815853
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (52).txt",
+      "line": 45,
+      "minimum": 0.5094407644523326,
+      "maximum": 1.0113991717376605
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (54).txt",
+      "line": 1,
+      "minimum": -0.0006636515124342305,
+      "maximum": 0.8758914460410689
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (54).txt",
+      "line": 40,
+      "minimum": 0.5746605471928398,
+      "maximum": 1.0006567362947518
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (55).txt",
+      "line": 25,
+      "minimum": -0.0014095411774861302,
+      "maximum": 0.6275592052255986
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (55).txt",
+      "line": 45,
+      "minimum": -0.0022585785581299075,
+      "maximum": 0.9775787930113088
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (56).txt",
+      "line": 1,
+      "minimum": -0.004754467916395555,
+      "maximum": 0.862853805353367
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (6).txt",
+      "line": 39,
+      "minimum": 0.48762688911143504,
+      "maximum": 1.0003118883148217
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (6).txt",
+      "line": 79,
+      "minimum": 0.4027118863367507,
+      "maximum": 1.0018689208727654
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (60).txt",
+      "line": 24,
+      "minimum": -0.0010821368243243215,
+      "maximum": 0.6483164000397456
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (64).txt",
+      "line": 39,
+      "minimum": -0.001846933069511357,
+      "maximum": 0.7417385366483139
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (67).txt",
+      "line": 47,
+      "minimum": -0.0016649590163934497,
+      "maximum": 0.6015678364071039
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (68).txt",
+      "line": 40,
+      "minimum": 0.5451803768382353,
+      "maximum": 1.000651041666667
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (70).txt",
+      "line": 5,
+      "minimum": -0.008941022311983016,
+      "maximum": 0.7327594173759376
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (70).txt",
+      "line": 14,
+      "minimum": -0.003056294565687049,
+      "maximum": 0.45502895925615816
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (70).txt",
+      "line": 28,
+      "minimum": 0.5392568731502037,
+      "maximum": 1.0000956510994727
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (72).txt",
+      "line": 25,
+      "minimum": -0.0014698775773195338,
+      "maximum": 0.561634181701031
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (73).txt",
+      "line": 7,
+      "minimum": -0.0023774245689655304,
+      "maximum": 0.6177128232758621
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (74).txt",
+      "line": 2,
+      "minimum": -0.0010296299188007434,
+      "maximum": 0.7845139512414117
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (74).txt",
+      "line": 79,
+      "minimum": 0.3986642333545536,
+      "maximum": 1.0077278528809666
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (78).txt",
+      "line": 54,
+      "minimum": -0.0007195911268248131,
+      "maximum": 0.8919270833333334
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (81).txt",
+      "line": 29,
+      "minimum": -0.0029382164301309938,
+      "maximum": 0.5782984215793304
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (82).txt",
+      "line": 1,
+      "minimum": -0.000599058301343572,
+      "maximum": 0.139099238243762
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (84).txt",
+      "line": 11,
+      "minimum": 0.034627159552845684,
+      "maximum": 1.0002791539634146
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (85).txt",
+      "line": 82,
+      "minimum": 0.8055584881756757,
+      "maximum": 1.0057889921171173
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (89).txt",
+      "line": 70,
+      "minimum": -0.000828470723151651,
+      "maximum": 0.7676585829285844
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (9).txt",
+      "line": 28,
+      "minimum": 0.23734446435993364,
+      "maximum": 1.0003884332138402
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (90).txt",
+      "line": 98,
+      "minimum": -0.0017744855182925956,
+      "maximum": 0.9346497078252033
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (92).txt",
+      "line": 74,
+      "minimum": 0.7951151877133107,
+      "maximum": 1.0019347936220138
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (95).txt",
+      "line": 28,
+      "minimum": 0.41406250000000017,
+      "maximum": 1.0001953125
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (97).txt",
+      "line": 3,
+      "minimum": -0.0012068089430894065,
+      "maximum": 0.31020388719512193
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (97).txt",
+      "line": 47,
+      "minimum": 0.6597534966315174,
+      "maximum": 1.002913382853691
+    },
+    {
+      "label": "labels\\train\\Wheat_ST-1 (98).txt",
+      "line": 3,
+      "minimum": -0.00010557432432436083,
+      "maximum": 0.5968380489864866
+    },
+    {
+      "label": "labels\\val\\BGMST (1).txt",
+      "line": 20,
+      "minimum": -0.0070611123826963195,
+      "maximum": 0.9271372167544061
+    },
+    {
+      "label": "labels\\val\\BGMST (1).txt",
+      "line": 102,
+      "minimum": 0.6969859586331382,
+      "maximum": 1.0050601051685915
+    },
+    {
+      "label": "labels\\val\\BGMST (1).txt",
+      "line": 103,
+      "minimum": 0.7949738716241213,
+      "maximum": 1.0003755086940436
+    },
+    {
+      "label": "labels\\val\\BGMST (10).txt",
+      "line": 25,
+      "minimum": 0.1699896304675717,
+      "maximum": 1.00262018022199
+    },
+    {
+      "label": "labels\\val\\BGMST (10).txt",
+      "line": 71,
+      "minimum": 0.4969448794731468,
+      "maximum": 1.002594635474631
+    },
+    {
+      "label": "labels\\val\\BGMST (10).txt",
+      "line": 72,
+      "minimum": 0.6125224252071962,
+      "maximum": 1.0005474698470456
+    },
+    {
+      "label": "labels\\val\\BGMST (10).txt",
+      "line": 108,
+      "minimum": 0.7758281004007443,
+      "maximum": 1.000785685320357
+    },
+    {
+      "label": "labels\\val\\BGMST (2).txt",
+      "line": 67,
+      "minimum": -0.0008798391151331542,
+      "maximum": 0.6030603983674917
+    },
+    {
+      "label": "labels\\val\\BGMST (2).txt",
+      "line": 84,
+      "minimum": -0.007126611906023528,
+      "maximum": 0.9529511128775835
+    },
+    {
+      "label": "labels\\val\\BGMST (2).txt",
+      "line": 105,
+      "minimum": 0.421407160837308,
+      "maximum": 1.006519387034093
+    },
+    {
+      "label": "labels\\val\\BGMST (50).txt",
+      "line": 5,
+      "minimum": -0.0037563198973845848,
+      "maximum": 0.17581701472884834
+    },
+    {
+      "label": "labels\\val\\MaizeST (163).txt",
+      "line": 3,
+      "minimum": -0.0016356854592148695,
+      "maximum": 0.4652449324324324
+    },
+    {
+      "label": "labels\\val\\MaizeST (165).txt",
+      "line": 39,
+      "minimum": -0.002151286466774723,
+      "maximum": 0.5767715649198631
+    },
+    {
+      "label": "labels\\val\\MaizeST (166).txt",
+      "line": 16,
+      "minimum": 0.2800848290318355,
+      "maximum": 1.0019847345953972
+    },
+    {
+      "label": "labels\\val\\MaizeST (167).txt",
+      "line": 8,
+      "minimum": -0.00411877908258411,
+      "maximum": 0.6182421756305075
+    },
+    {
+      "label": "labels\\val\\MaizeST (167).txt",
+      "line": 34,
+      "minimum": 0.5329646298174442,
+      "maximum": 1.0064522597409484
+    },
+    {
+      "label": "labels\\val\\MaizeST (168).txt",
+      "line": 11,
+      "minimum": -0.0021974885844748865,
+      "maximum": 0.2295359924791834
+    },
+    {
+      "label": "labels\\val\\MaizeST (168).txt",
+      "line": 33,
+      "minimum": -0.00737597576006556,
+      "maximum": 0.8925932191556437
+    },
+    {
+      "label": "labels\\val\\MaizeST (168).txt",
+      "line": 34,
+      "minimum": -0.00780986509274868,
+      "maximum": 0.7614259222519811
+    },
+    {
+      "label": "labels\\val\\MaizeST (168).txt",
+      "line": 36,
+      "minimum": -0.0014531751038216914,
+      "maximum": 0.8730518319928507
+    },
+    {
+      "label": "labels\\val\\MaizeST (171).txt",
+      "line": 1,
+      "minimum": -0.00039966126900197715,
+      "maximum": 0.06644133198553713
+    },
+    {
+      "label": "labels\\val\\MaizeST (171).txt",
+      "line": 32,
+      "minimum": 0.328253403272137,
+      "maximum": 1.0003423566878982
+    },
+    {
+      "label": "labels\\val\\MaizeST (171).txt",
+      "line": 43,
+      "minimum": 0.5863272358996846,
+      "maximum": 1.0005008652822152
+    },
+    {
+      "label": "labels\\val\\MaizeST (172).txt",
+      "line": 19,
+      "minimum": -0.001280679223744293,
+      "maximum": 0.3394848464499955
+    },
+    {
+      "label": "labels\\val\\MaizeST (172).txt",
+      "line": 33,
+      "minimum": -0.004390218899823376,
+      "maximum": 0.7668024817799943
+    },
+    {
+      "label": "labels\\val\\MaizeST (172).txt",
+      "line": 41,
+      "minimum": 0.7717008151575238,
+      "maximum": 1.0123536985018728
+    },
+    {
+      "label": "labels\\val\\MaizeST (172).txt",
+      "line": 43,
+      "minimum": 0.5835601473828437,
+      "maximum": 1.007304945703494
+    },
+    {
+      "label": "labels\\val\\MaizeST (174).txt",
+      "line": 6,
+      "minimum": -0.004617164768216103,
+      "maximum": 0.6803898001508295
+    },
+    {
+      "label": "labels\\val\\MaizeST (174).txt",
+      "line": 11,
+      "minimum": 0.27731518282988865,
+      "maximum": 1.0028828828828829
+    },
+    {
+      "label": "labels\\val\\MaizeST (175).txt",
+      "line": 44,
+      "minimum": 0.5156250000000002,
+      "maximum": 1.0084166666666667
+    },
+    {
+      "label": "labels\\val\\MaizeST (99).txt",
+      "line": 32,
+      "minimum": 0.8470022624434389,
+      "maximum": 1.0060897435897436
+    },
+    {
+      "label": "labels\\val\\MST (50).txt",
+      "line": 22,
+      "minimum": 0.03555123458085091,
+      "maximum": 1.007937423661809
+    },
+    {
+      "label": "labels\\val\\MST (51).txt",
+      "line": 8,
+      "minimum": -0.002074565915396362,
+      "maximum": 0.7912130989120609
+    },
+    {
+      "label": "labels\\val\\MST (51).txt",
+      "line": 9,
+      "minimum": -0.0013151602104256566,
+      "maximum": 0.8908815558743823
+    },
+    {
+      "label": "labels\\val\\MST (51).txt",
+      "line": 17,
+      "minimum": -0.008248196324187673,
+      "maximum": 0.11344616181297947
+    },
+    {
+      "label": "labels\\val\\MST (51).txt",
+      "line": 18,
+      "minimum": -0.0038730179747757426,
+      "maximum": 0.1841252468911031
+    },
+    {
+      "label": "labels\\val\\MST (51).txt",
+      "line": 55,
+      "minimum": 0.4031952854671281,
+      "maximum": 1.0013240099961553
+    },
+    {
+      "label": "labels\\val\\MST (51).txt",
+      "line": 74,
+      "minimum": -0.0021249223671369216,
+      "maximum": 0.46083144796380093
+    },
+    {
+      "label": "labels\\val\\MST (51).txt",
+      "line": 143,
+      "minimum": 0.21860773044850143,
+      "maximum": 1.000388776200135
+    },
+    {
+      "label": "labels\\val\\MST (52).txt",
+      "line": 67,
+      "minimum": -0.01443750000000003,
+      "maximum": 1.00025
+    },
+    {
+      "label": "labels\\val\\MST(large) (4).txt",
+      "line": 4,
+      "minimum": -0.011297920376917106,
+      "maximum": 0.9101947715371735
+    },
+    {
+      "label": "labels\\val\\R-JT (36).txt",
+      "line": 58,
+      "minimum": -0.0029585798816568216,
+      "maximum": 0.6346153846153845
+    },
+    {
+      "label": "labels\\val\\R-JT (36).txt",
+      "line": 62,
+      "minimum": -0.005814102564102487,
+      "maximum": 0.37115384615384617
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (145).txt",
+      "line": 17,
+      "minimum": -0.0007699718362115492,
+      "maximum": 0.5193481994288541
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (145).txt",
+      "line": 25,
+      "minimum": 0.3973006556683587,
+      "maximum": 1.000820411643401
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (146).txt",
+      "line": 4,
+      "minimum": -0.0012785162141779698,
+      "maximum": 0.921362415158371
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (147).txt",
+      "line": 1,
+      "minimum": -0.0003883851777522918,
+      "maximum": 0.13886479835626914
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (147).txt",
+      "line": 16,
+      "minimum": 0.1697256087766641,
+      "maximum": 1.000002635288165
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (147).txt",
+      "line": 21,
+      "minimum": -0.0011510724852070962,
+      "maximum": 0.39774562376725836
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (148).txt",
+      "line": 1,
+      "minimum": -0.003267621703853956,
+      "maximum": 0.16371122802569302
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (151).txt",
+      "line": 41,
+      "minimum": -0.0015170614446528494,
+      "maximum": 0.8043479323014386
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (152).txt",
+      "line": 2,
+      "minimum": -0.0009011563689505231,
+      "maximum": 0.7309872999082381
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (154).txt",
+      "line": 10,
+      "minimum": -0.0008812881097561148,
+      "maximum": 0.3357469512195122
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (155).txt",
+      "line": 64,
+      "minimum": 0.8967406017945544,
+      "maximum": 1.011061262376238
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (156).txt",
+      "line": 2,
+      "minimum": -0.005764419059556343,
+      "maximum": 0.8269325611041476
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (156).txt",
+      "line": 4,
+      "minimum": -0.007414446537495456,
+      "maximum": 0.5900529383073196
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (156).txt",
+      "line": 5,
+      "minimum": -0.004425583813179738,
+      "maximum": 0.4509178937739923
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (156).txt",
+      "line": 22,
+      "minimum": 0.39730645956607485,
+      "maximum": 1.0007951183431953
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (156).txt",
+      "line": 51,
+      "minimum": -0.0016303027849740998,
+      "maximum": 0.8069671578151986
+    },
+    {
+      "label": "labels\\val\\Wheat_ST-1 (157).txt",
+      "line": 1,
+      "minimum": -0.002851562499999997,
+      "maximum": 0.9733191636029412
+    }
+  ]
+}

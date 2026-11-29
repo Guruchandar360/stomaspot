@@ -1,0 +1,16 @@
+{
+  "architecture": "yolov8s-seg",
+  "training_seed": 0,
+  "checkpoint": "weights/best.pt",
+  "sha256": "b5b1969a7e461e0c7c9eb5a4a5e445accb3dfdbbdf6111ef1a323a849a0cc380",
+  "source_experiment": "comparison_seed0_v1/yolov8s-seg/seed0/training",
+  "evaluation": "locked_evaluation_v4",
+  "defaults": {
+    "confidence": 0.45,
+    "nms_iou": 0.7,
+    "imgsz": 1280,
+    "rect": false,
+    "max_det": 1000
+  },
+  "note": "Confidence selected on validation images only. Not the deployed model. External validation remains pending."
+}

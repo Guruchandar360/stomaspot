@@ -19,4 +19,4 @@ Thumbs.db
 .DS_Store
 
 # Generated Ultralytics dataset indexes
-Data/**/*.cache
+Data_70_15_15/**/*.cache
